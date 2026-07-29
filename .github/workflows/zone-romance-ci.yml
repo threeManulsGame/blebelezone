@@ -1,0 +1,25 @@
+name: zone-romance-ci
+
+on:
+  push:
+    paths:
+      - 'apps/zone-romance/**'
+  pull_request:
+    paths:
+      - 'apps/zone-romance/**'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/zone-romance
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: apps/zone-romance/package-lock.json
+      - run: npm ci
+      - run: npm run verify:all

@@ -1,0 +1,15 @@
+[Unit]
+Description=Zone Romance static game server (:8080)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/blebelezone/apps/zone-romance
+Environment=ZONE_ROMANCE_HOST=0.0.0.0
+Environment=ZONE_ROMANCE_PORT=8080
+ExecStart=/bin/bash scripts/serve-forever.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

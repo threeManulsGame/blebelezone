@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+
+# Local AI / editor tooling (not part of the game)
+.cursor/
+.grok-fusion/
+
+# Non-game tooling and private exports
+tools/
+discord-export/
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+
+# Node / build artifacts (safety net)
+node_modules/
+**/node_modules/
+**/dist/
+**/dist-ssr/
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json

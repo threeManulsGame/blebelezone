@@ -1,0 +1,22 @@
+{
+  "id": "ep_noxikly",
+  "title": "Роут Ноксикли",
+  "start": "x1",
+  "nodes": [
+    {
+      "id": "x1",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Эта дорога уже вплетена в общую историю Зоны. Ищи меня у склона и у сердца горы.",
+      "bg": "lobby",
+      "next": "x2"
+    },
+    {
+      "id": "x2",
+      "type": "end",
+      "text": "…",
+      "endingId": "ending_noxikly",
+      "bg": "lobby"
+    }
+  ]
+}

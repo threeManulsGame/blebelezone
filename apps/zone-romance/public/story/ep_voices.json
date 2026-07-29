@@ -1,0 +1,1079 @@
+{
+  "id": "ep_voices",
+  "title": "Голоса Зоны",
+  "start": "ev_start",
+  "nodes": [
+    {
+      "id": "ev_start",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ночной эфир. Каждый, кого вы тронули вниманием, получает право сказать длиннее — не лозунгом, а привычкой.",
+      "next": "ev_hub",
+      "bg": "spawn_rim"
+    },
+    {
+      "id": "ev_hub",
+      "type": "choice",
+      "text": "Кого слушать?",
+      "options": [
+        {
+          "text": "Слушать Марта",
+          "next": "ev_MartaDera"
+        },
+        {
+          "text": "Слушать Ложка",
+          "next": "ev_lozhka"
+        },
+        {
+          "text": "Слушать Кракен",
+          "next": "ev_Crackenfog"
+        },
+        {
+          "text": "Слушать Ноксикли",
+          "next": "ev_Noxikly"
+        },
+        {
+          "text": "Слушать Нектор",
+          "next": "ev_NE_nektor"
+        },
+        {
+          "text": "Слушать Васикир",
+          "next": "ev_vasikir"
+        },
+        {
+          "text": "Слушать Соль",
+          "next": "ev_GrusianSalt"
+        },
+        {
+          "text": "Слушать Аполлон",
+          "next": "ev_Apollon_Grief"
+        },
+        {
+          "text": "Слушать Вульфус",
+          "next": "ev_Wulfus"
+        },
+        {
+          "text": "Слушать Катансер",
+          "next": "ev_Catanser"
+        },
+        {
+          "text": "Слушать Капиал",
+          "next": "ev_Kapial"
+        },
+        {
+          "text": "Слушать Mel",
+          "next": "ev_Mel"
+        },
+        {
+          "text": "Слушать Море",
+          "next": "ev_Ayumi_Mori"
+        },
+        {
+          "text": "Слушать Доктор Мэйси",
+          "next": "ev_DoctorMaysi"
+        },
+        {
+          "text": "Слушать Сегик",
+          "next": "ev_segik"
+        },
+        {
+          "text": "Слушать Бобрик",
+          "next": "ev_Trepang"
+        },
+        {
+          "text": "Слушать Рыбак",
+          "next": "ev_RusskiRibak389"
+        },
+        {
+          "text": "Слушать Oniscidea",
+          "next": "ev_Oniscidea"
+        },
+        {
+          "text": "Слушать Tz055",
+          "next": "ev_Tz055"
+        },
+        {
+          "text": "Завершить эфир",
+          "next": "ev_end"
+        }
+      ],
+      "bg": "voice_booth"
+    },
+    {
+      "id": "ev_MartaDera",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Я копаю не ради скрина. Ради того, чтобы под ногами был свой слой земли — и чтобы никто не топтал его «ради общего дела», не спросив.",
+      "next": "ev_MartaDera_1",
+      "bg": "voice_booth"
+    },
+    {
+      "id": "ev_MartaDera_1",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Васька из тайги не просит медалей. Она просто сидит на краю раскопа и смотрит, как ты не сдаёшься. Я учусь у неё молчать, когда слова ломают план.",
+      "next": "ev_MartaDera_2",
+      "bg": "voice_booth"
+    },
+    {
+      "id": "ev_MartaDera_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "В эфире слышен только скрип лопаты и дыхание. Марта не смотрит в камеру — она смотрит, остался ли ты.",
+      "next": "ev_MartaDera_3",
+      "bg": "voice_booth"
+    },
+    {
+      "id": "ev_MartaDera_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Между вами — согласие не тащить геройство. Только общий край биома и честное «я здесь».",
+      "next": "ev_MartaDera_4",
+      "bg": "voice_booth"
+    },
+    {
+      "id": "ev_MartaDera_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Марта замолкает, остаётся запах земли и тихая уверенность: близость здесь растёт из совместной копки, а не из громких признаний.",
+      "next": "ev_MartaDera_aff",
+      "bg": "voice_booth"
+    },
+    {
+      "id": "ev_MartaDera_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "MartaDera": 3
+        },
+        "romanceToward": "MartaDera"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_lozhka",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Я могу орать капсом до рассвета — и всё равно боюсь, что меня снова сделают «мамой сезона». Я не против заботы. Я против короны, которую надевают без спроса.",
+      "next": "ev_lozhka_1",
+      "bg": "voice_booth"
+    },
+    {
+      "id": "ev_lozhka_1",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Коты не спрашивают, полезен ли ты. Они просто садятся на колени, когда холодно. Я учусь у них не опекать — а быть рядом.",
+      "next": "ev_lozhka_2",
+      "bg": "voice_booth"
+    },
+    {
+      "id": "ev_lozhka_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Миска на столе дымится. Ложка ругается тихо — так, что слышно только тебе.",
+      "next": "ev_lozhka_3",
+      "bg": "archive_vault"
+    },
+    {
+      "id": "ev_lozhka_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Смех здесь не броня. Это способ сказать: «я не ушла, хотя могла».",
+      "next": "ev_lozhka_4",
+      "bg": "archive_vault"
+    },
+    {
+      "id": "ev_lozhka_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Ложка замолкает, остаётся тепло миски: забота Зоны пахнет едой и капсом, который вдруг становится шёпотом.",
+      "next": "ev_lozhka_aff",
+      "bg": "archive_vault"
+    },
+    {
+      "id": "ev_lozhka_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "lozhka": 3
+        },
+        "romanceToward": "lozhka"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Crackenfog",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Доброе утро. Даже если у тебя в голове ночь. Я щёлкаю затвор не ради лайков — чтобы потом было что положить в капсулу, когда сезон сделает вид, что нас не было.",
+      "next": "ev_Crackenfog_1",
+      "bg": "archive_vault"
+    },
+    {
+      "id": "ev_Crackenfog_1",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Мем — щит, пока пинг не упал. Когда падает — я снимаю фильтр. Страшно. Но кадр честнее.",
+      "next": "ev_Crackenfog_2",
+      "bg": "archive_vault"
+    },
+    {
+      "id": "ev_Crackenfog_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На плёнке — не идеальные лица. Зато настоящие. Кракен ловит момент, когда ты перестаёшь позировать.",
+      "next": "ev_Crackenfog_3",
+      "bg": "archive_vault"
+    },
+    {
+      "id": "ev_Crackenfog_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ты слышишь не щелчок камеры — доверие, которое не переживёт архив без свидетеля.",
+      "next": "ev_Crackenfog_4",
+      "bg": "twilight_bridge"
+    },
+    {
+      "id": "ev_Crackenfog_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Кракен замолкает, остаётся свет вспышки в памяти: сезон был, и ты в кадре — не как декор, а как причина щёлкнуть ещё раз.",
+      "next": "ev_Crackenfog_aff",
+      "bg": "twilight_bridge"
+    },
+    {
+      "id": "ev_Crackenfog_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Crackenfog": 3
+        },
+        "romanceToward": "Crackenfog"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Noxikly",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Ивенты шумят. Внутри — другой звук. Я учусь не заливать его отчётами. Иногда план — это просто «посидим, пока не отпустит».",
+      "next": "ev_Noxikly_1",
+      "bg": "twilight_bridge"
+    },
+    {
+      "id": "ev_Noxikly_1",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Капс на созвоне — броня. С тобой я могу говорить без неё. Не потому что ты особенный. Потому что ты слушаешь дольше, чем чат ждёт.",
+      "next": "ev_Noxikly_2",
+      "bg": "twilight_bridge"
+    },
+    {
+      "id": "ev_Noxikly_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ледяной воздух режет голос. Ноксикли говорит тише — и от этого каждое слово весит больше.",
+      "next": "ev_Noxikly_3",
+      "bg": "portal"
+    },
+    {
+      "id": "ev_Noxikly_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Провал броска не стыд. Стыд — притвориться, что не страшно.",
+      "next": "ev_Noxikly_4",
+      "bg": "portal"
+    },
+    {
+      "id": "ev_Noxikly_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Ноксикли замолкает, остаётся ровное дыхание: тишина, которую не надо заполнять мемами.",
+      "next": "ev_Noxikly_aff",
+      "bg": "portal"
+    },
+    {
+      "id": "ev_Noxikly_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Noxikly": 3
+        },
+        "romanceToward": "Noxikly"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_NE_nektor",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "О, привет. Сегодня без гифки — только я. Второй голос тоже здесь, не пугайся. Мы спорим, но оба помним, кто тебя пинганул первым.",
+      "next": "ev_NE_nektor_1",
+      "bg": "portal"
+    },
+    {
+      "id": "ev_NE_nektor_1",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "Tenor спасает, когда язык не тянет. Но если ты останешься после смеха — услышишь то, что не влезает в превью.",
+      "next": "ev_NE_nektor_2",
+      "bg": "night"
+    },
+    {
+      "id": "ev_NE_nektor_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Стерео в эфире: один шутит, другой режет правду. Ты — не зритель. Ты тот, ради кого мы не делим себя пополам.",
+      "next": "ev_NE_nektor_3",
+      "bg": "night"
+    },
+    {
+      "id": "ev_NE_nektor_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Мем — вход. Серьёзность — комната за дверью. Ты уже внутри.",
+      "next": "ev_NE_nektor_4",
+      "bg": "night"
+    },
+    {
+      "id": "ev_NE_nektor_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Нектор замолкает, остаётся эхо двух голосов: целость, которую не надо выбирать — только беречь.",
+      "next": "ev_NE_nektor_aff",
+      "bg": "night"
+    },
+    {
+      "id": "ev_NE_nektor_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "NE_nektor": 3
+        },
+        "romanceToward": "NE_nektor"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_vasikir",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Доброе утро. Списки короткие, дни — нет. Я не прошу геройствовать. Прошу не исчезать из пинга, когда стыдно быть «недостаточно полезным».",
+      "next": "ev_vasikir_1",
+      "bg": "radio_tower"
+    },
+    {
+      "id": "ev_vasikir_1",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "«Спокойной ночи» — не ритуал ради таблички. Это способ сказать: ты в списке живых. Сегодня скажу иначе, если ты останешься слушать.",
+      "next": "ev_vasikir_2",
+      "bg": "market_lane"
+    },
+    {
+      "id": "ev_vasikir_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Схема на столе шуршит. Васикир смотрит не на бумагу — на тебя.",
+      "next": "ev_vasikir_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_vasikir_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Утро и ночь стыкуются в одном дне. Любовь здесь начинается с «ты не строка в таблице».",
+      "next": "ev_vasikir_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_vasikir_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Васикир замолкает, остаётся тёплый маркер на схеме: место, где ты нужен не как ресурс, а как человек.",
+      "next": "ev_vasikir_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_vasikir_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "vasikir": 3
+        },
+        "romanceToward": "vasikir"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_GrusianSalt",
+      "type": "say",
+      "speaker": "GrusianSalt",
+      "text": "Место у костра свободно. Děkuji заранее — за то, что пришёл без фанфар.",
+      "next": "ev_GrusianSalt_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_GrusianSalt_1",
+      "type": "say",
+      "speaker": "GrusianSalt",
+      "text": "Я редко кричу. Зато когда говорю — это не анонс ивента. Это «я рад, что ты тут».",
+      "next": "ev_GrusianSalt_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_GrusianSalt_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Дым режет глаза. Соль не предлагает геройство — только сухое дерево и честное тепло.",
+      "next": "ev_GrusianSalt_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_GrusianSalt_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Короткое наблюдение: костёр лучше споров. Длинное — ты остался.",
+      "next": "ev_GrusianSalt_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_GrusianSalt_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Соль замолкает, остаётся треск веток: тихая благодарность, которой хватает на всю ночь.",
+      "next": "ev_GrusianSalt_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_GrusianSalt_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "GrusianSalt": 3
+        },
+        "romanceToward": "GrusianSalt"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Apollon_Grief",
+      "type": "say",
+      "speaker": "Apollon_Grief",
+      "text": "Агентство чувств объявляет: эффективность отменяется на пять минут. Ты — не тикет в Jira. Ты человек, который согласился послушать.",
+      "next": "ev_Apollon_Grief_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Apollon_Grief_1",
+      "type": "say",
+      "speaker": "Apollon_Grief",
+      "text": "Я оптимизировал шум как баг. Не вышло. Зато вышло это — неловко, зато настоящее.",
+      "next": "ev_Apollon_Grief_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Apollon_Grief_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Блокнот падает. На полу — не метрики, а имена.",
+      "next": "ev_Apollon_Grief_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Apollon_Grief_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Скрипт ломается красиво, когда в кадре появляется тепло.",
+      "next": "ev_Apollon_Grief_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Apollon_Grief_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Аполлон замолкает, остаётся смех сквозь смущение: порядок общаги держится и на багах.",
+      "next": "ev_Apollon_Grief_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Apollon_Grief_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Apollon_Grief": 3
+        },
+        "romanceToward": "Apollon_Grief"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Wulfus",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "ДОБРОГО ВРЕМЕНИ СУТОК. ТЫ СВОЙ. …шёпотом: даже когда сезон орёт «архив».",
+      "next": "ev_Wulfus_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Wulfus_1",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "Магазин — не только блоки. Это «я помню твой ник, когда ты забыл свой».",
+      "next": "ev_Wulfus_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Wulfus_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Капс — броня. Шёпот — доверие. Сегодня можешь выбрать второе.",
+      "next": "ev_Wulfus_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Wulfus_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Громко — чтобы вернуть. Тихо — чтобы остаться.",
+      "next": "ev_Wulfus_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Wulfus_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Вульфус замолкает, остаётся табличка «ты свой» — не на стене, в груди.",
+      "next": "ev_Wulfus_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Wulfus_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Wulfus": 3
+        },
+        "romanceToward": "Wulfus"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Catanser",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Курва, шумно. Яд выключаю. Садись. Не сдох — это не шутка, это инструкция.",
+      "next": "ev_Catanser_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Catanser_1",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Рендеры не спасают, когда внутри пусто. Ты сегодня не пустой — и я это вижу.",
+      "next": "ev_Catanser_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Catanser_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Общага на секунду затихает. Катансер не улыбается — просто не кусает.",
+      "next": "ev_Catanser_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Catanser_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Тишина рядом — редкий лут. Забери.",
+      "next": "ev_Catanser_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Catanser_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Катансер замолкает, остаётся облегчение: мир не съел тебя за пять минут.",
+      "next": "ev_Catanser_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Catanser_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Catanser": 3
+        },
+        "romanceToward": "Catanser"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Kapial",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Пу-пу-пу… окрошка. Без щита: еда = забота. Стыдно брать — тем более бери.",
+      "next": "ev_Kapial_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Kapial_1",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Анти-фарм — не про блоки. Про то, чтобы никто не жил одним гриндом вместо людей.",
+      "next": "ev_Kapial_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Kapial_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Красные уши от специй. Капиал смеётся — и вдруг серьёзнеет: «ешь».",
+      "next": "ev_Kapial_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Kapial_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Кваса может не быть. Тепла — хватит.",
+      "next": "ev_Kapial_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Kapial_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Капиал замолкает, остаётся пустая миска — лучшее доказательство доверия.",
+      "next": "ev_Kapial_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Kapial_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Kapial": 3
+        },
+        "romanceToward": "Kapial"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Mel",
+      "type": "say",
+      "speaker": "Mel",
+      "text": "Слов мало. Сегодня — чуть больше: ты не обязан заполнять тишину. Достаточно быть.",
+      "next": "ev_Mel_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Mel_1",
+      "type": "say",
+      "speaker": "Mel",
+      "text": "Архив лиц Зоны — не музей. Это «я помню, как ты смеялся, когда лагало».",
+      "next": "ev_Mel_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Mel_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Пойо кивает. Длинная фраза не нужна — нужна ты.",
+      "next": "ev_Mel_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Mel_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Настрой клавиши. И дыхание. Оба важны.",
+      "next": "ev_Mel_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Mel_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Мел замолкает, остаётся схема с твоим ником на полях — тихое «остался».",
+      "next": "ev_Mel_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Mel_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Mel": 3
+        },
+        "romanceToward": "Mel"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Ayumi_Mori",
+      "type": "say",
+      "speaker": "Ayumi_Mori",
+      "text": "Господа… то есть ты. Город не строится из постеров — из линий, которые не стыдно перечёркивать вместе.",
+      "next": "ev_Ayumi_Mori_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Ayumi_Mori_1",
+      "type": "say",
+      "speaker": "Ayumi_Mori",
+      "text": "Cobblemon — повод не гнуться в одиночку. Фронт держим вдвоём, даже если спорим о цвете крыши.",
+      "next": "ev_Ayumi_Mori_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Ayumi_Mori_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Разметка под ногами — обещание. Море смотрит, срежешь ли угол ради скрина.",
+      "next": "ev_Ayumi_Mori_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Ayumi_Mori_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Снег на городе — жест. Ты — второй слой тепла.",
+      "next": "ev_Ayumi_Mori_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Ayumi_Mori_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Море замолкает, остаётся ровная линия на земле: место, где ты стоишь не гостем.",
+      "next": "ev_Ayumi_Mori_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Ayumi_Mori_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Ayumi_Mori": 3
+        },
+        "romanceToward": "Ayumi_Mori"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_DoctorMaysi",
+      "type": "say",
+      "speaker": "DoctorMaysi",
+      "text": "Я лечу всех. Себя — откладываю. Сегодня странный рецепт: скажи мне, что пульс нормальный рядом с тобой.",
+      "next": "ev_DoctorMaysi_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_DoctorMaysi_1",
+      "type": "say",
+      "speaker": "DoctorMaysi",
+      "text": "Склад и Каппадокия в голове смешались с учебником. Ты — якорь, который не из конспекта.",
+      "next": "ev_DoctorMaysi_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_DoctorMaysi_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Стертоскоп холодный. Пальцы — нет.",
+      "next": "ev_DoctorMaysi_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_DoctorMaysi_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Попросить помощь себе — сложнее диплома. Но ты уже слушаешь.",
+      "next": "ev_DoctorMaysi_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_DoctorMaysi_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Мэйси замолкает, остаётся ровный ритм: разрешение жить не только «полезным».",
+      "next": "ev_DoctorMaysi_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_DoctorMaysi_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "DoctorMaysi": 3
+        },
+        "romanceToward": "DoctorMaysi"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_segik",
+      "type": "say",
+      "speaker": "segik",
+      "text": "А писать можно? Можно. Особенно когда страшно. Я пишу крупно, будто несмелость — шрифт.",
+      "next": "ev_segik_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_segik_1",
+      "type": "say",
+      "speaker": "segik",
+      "text": "Биомы помню по цвету. Людей — по тому, кто остался, когда лагало.",
+      "next": "ev_segik_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_segik_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Эмодзи вместо речи. Но сегодня — слово. Одно. Твоё имя.",
+      "next": "ev_segik_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_segik_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Остаться — мой любимый глагол.",
+      "next": "ev_segik_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_segik_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Сегик замолкает, остаётся сообщение без стикера: «я тут» — и этого хватает.",
+      "next": "ev_segik_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_segik_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "segik": 3
+        },
+        "romanceToward": "segik"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Trepang",
+      "type": "say",
+      "speaker": "Trepang",
+      "text": "Твёрдый бобр на связи. Плотина кривая — зато наша. Печеньку — после края.",
+      "next": "ev_Trepang_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Trepang_1",
+      "type": "say",
+      "speaker": "Trepang",
+      "text": "Bioshock в голове — не копипаста. Это «хочу спуститься и не утонуть в одиночку».",
+      "next": "ev_Trepang_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Trepang_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Чертёж воронки шуршит. Страх — данные. Делим пополам.",
+      "next": "ev_Trepang_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Trepang_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Шерсть, тепло, без шутки. На секунду.",
+      "next": "ev_Trepang_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Trepang_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Бобрик замолкает, остаётся запах дерева: гордость кривого шедевра.",
+      "next": "ev_Trepang_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Trepang_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Trepang": 3
+        },
+        "romanceToward": "Trepang"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_RusskiRibak389",
+      "type": "say",
+      "speaker": "RusskiRibak389",
+      "text": "Со склада — тишина или наблюдатель. Сегодня оба. Мало слов. Хватит.",
+      "next": "ev_RusskiRibak389_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_RusskiRibak389_1",
+      "type": "say",
+      "speaker": "RusskiRibak389",
+      "text": "Погода врёт. Склад — реже. Люди — почти никогда, если не бежать.",
+      "next": "ev_RusskiRibak389_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_RusskiRibak389_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Булыжник в кармане. Не бросай. Не мне — себе.",
+      "next": "ev_RusskiRibak389_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_RusskiRibak389_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Холодно. Вдвоём — терпимо.",
+      "next": "ev_RusskiRibak389_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_RusskiRibak389_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Рыбак замолкает, остаётся общий след на снегу: доказательство, что ты не прошёл мимо.",
+      "next": "ev_RusskiRibak389_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_RusskiRibak389_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "RusskiRibak389": 3
+        },
+        "romanceToward": "RusskiRibak389"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Oniscidea",
+      "type": "say",
+      "speaker": "Oniscidea",
+      "text": "Сладких снов можно делить. Напиши в три часа — отвечу. Даже если разбужу свой страх — лучше, чем оставить тебя одного.",
+      "next": "ev_Oniscidea_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Oniscidea_1",
+      "type": "say",
+      "speaker": "Oniscidea",
+      "text": "Шутки для кека не отменяют готовности скинуться сердцем. Серверу — деньги. Тебе — время.",
+      "next": "ev_Oniscidea_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Oniscidea_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ночь тонкая. Онисидея не обещает лёгкого — обещает ответ.",
+      "next": "ev_Oniscidea_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Oniscidea_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "До трёх. И после.",
+      "next": "ev_Oniscidea_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Oniscidea_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Онисидея замолкает, остаётся уведомление без паники: кто-то на страже твоей бессонницы.",
+      "next": "ev_Oniscidea_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Oniscidea_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Oniscidea": 3
+        },
+        "romanceToward": "Oniscidea"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_Tz055",
+      "type": "say",
+      "speaker": "Tz055",
+      "text": "Протокол врёт, когда связь дрожит. Я ищу обход — к тебе маршрут короче, чем в настройках.",
+      "next": "ev_Tz055_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Tz055_1",
+      "type": "say",
+      "speaker": "Tz055",
+      "text": "Частоты плывут. Маяк можешь быть ты. Я — только карта.",
+      "next": "ev_Tz055_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Tz055_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Масонская ложа шутит жёстко, чтобы не плакать. Ты услышал оба слоя.",
+      "next": "ev_Tz055_3",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Tz055_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Пинг дошёл. Хорошо.",
+      "next": "ev_Tz055_4",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Tz055_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Когда Тз замолкает, остаётся стабильный сигнал: «не потерялся».",
+      "next": "ev_Tz055_aff",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "ev_Tz055_aff",
+      "type": "setFlag",
+      "effects": {
+        "addAffection": {
+          "Tz055": 3
+        },
+        "romanceToward": "Tz055"
+      },
+      "next": "ev_hub"
+    },
+    {
+      "id": "ev_end",
+      "type": "end",
+      "endingId": "episode_gate",
+      "text": "Эфир окончен. Имена остаются — и завтра Бездна будет говорить ими.",
+      "bg": "night"
+    }
+  ]
+}

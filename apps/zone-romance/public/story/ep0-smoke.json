@@ -1,0 +1,41 @@
+{
+  "id": "ep0-smoke",
+  "title": "Smoke",
+  "start": "s1",
+  "nodes": [
+    {
+      "id": "s1",
+      "type": "say",
+      "speaker": "GoodGameIsGood",
+      "text": "Smoke test. Привет, {nick}.",
+      "bg": "lobby",
+      "next": "c1"
+    },
+    {
+      "id": "c1",
+      "type": "choice",
+      "text": "Выбор?",
+      "options": [
+        {
+          "text": "К Марте",
+          "next": "end",
+          "effects": {
+            "addAffection": {
+              "MartaDera": 1
+            }
+          }
+        },
+        {
+          "text": "Дальше",
+          "next": "end"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "text": "ok",
+      "endingId": "ending_friend"
+    }
+  ]
+}

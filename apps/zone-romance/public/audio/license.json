@@ -1,0 +1,222 @@
+{
+  "tracks": [
+    {
+      "path": "/audio/bgm-campaign.ogg",
+      "title": "Campaign loop (YouTube)",
+      "license": "private / friends-only",
+      "source": "https://www.youtube.com/watch?v=g0-XyAxkgzg",
+      "mood": "full playthrough — single loop"
+    },
+    {
+      "path": "/audio/bgm-warm.ogg",
+      "title": "Sunset Plains (edit)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/sunset-plains",
+      "mood": "legacy / spare"
+    },
+    {
+      "path": "/audio/bgm-soft.ogg",
+      "title": "Sunset Plains (soft edit)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/sunset-plains",
+      "mood": "zone_s9"
+    },
+    {
+      "path": "/audio/bgm-night.ogg",
+      "title": "First Light Particles (edit)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/first-light-particles-%E2%80%93-cc0-atmospheric-pianoambient-track",
+      "mood": "mason_lodge"
+    },
+    {
+      "path": "/audio/bgm-crystal.ogg",
+      "title": "Crystal Cave / song18 (edit)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/crystal-cave-song18",
+      "mood": "crystal"
+    },
+    {
+      "path": "/audio/bgm-fog.ogg",
+      "title": "The Budding of Consciousness (dark edit)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/the-budding-of-consciousness-%E2%80%93-cc0-ambient-minimalist-theme-yoiyami-blue-series-%E2%80%93-no4",
+      "mood": "bezdna_s10"
+    },
+    {
+      "path": "/audio/bgm-forest.ogg",
+      "title": "Forest Ambience",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/forest-ambience",
+      "mood": "forest / living_biome"
+    },
+    {
+      "path": "/audio/bgm-lobby-alt.ogg",
+      "title": "ambient-ish",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-ish-stuff",
+      "mood": "lobby"
+    },
+    {
+      "path": "/audio/bgm-obshaga.ogg",
+      "title": "Approaching The Green Grass (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "obshaga"
+    },
+    {
+      "path": "/audio/bgm-sklad-deep.ogg",
+      "title": "Underground (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-music",
+      "mood": "sklad"
+    },
+    {
+      "path": "/audio/bgm-portal.ogg",
+      "title": "spacetheme (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/space-theme",
+      "mood": "portal"
+    },
+    {
+      "path": "/audio/bgm-twilight.ogg",
+      "title": "Bleakwood (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-music",
+      "mood": "fog / twilight_bridge"
+    },
+    {
+      "path": "/audio/bgm-night-solitude.ogg",
+      "title": "Nighttime Solitude (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/nighttime-solitude",
+      "mood": "night"
+    },
+    {
+      "path": "/audio/bgm-ppl.ogg",
+      "title": "deathly_ambience remix (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-ish-stuff",
+      "mood": "ppl_plaza"
+    },
+    {
+      "path": "/audio/bgm-builders.ogg",
+      "title": "Brightwood (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-music",
+      "mood": "builders_den"
+    },
+    {
+      "path": "/audio/bgm-ice.ogg",
+      "title": "Bleakwood alt (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-music",
+      "mood": "ice_biome"
+    },
+    {
+      "path": "/audio/bgm-spider.ogg",
+      "title": "Underground alt (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-music",
+      "mood": "spider_biome"
+    },
+    {
+      "path": "/audio/bgm-event.ogg",
+      "title": "Earth Is All We Have (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "event_stage"
+    },
+    {
+      "path": "/audio/bgm-city.ogg",
+      "title": "spacetheme alt (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/space-theme",
+      "mood": "city_grid"
+    },
+    {
+      "path": "/audio/bgm-helper.ogg",
+      "title": "ambient-ish alt (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-ish-stuff",
+      "mood": "helper_chat"
+    },
+    {
+      "path": "/audio/bgm-party.ogg",
+      "title": "ItaloLoopDikkoDikko (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "rooftop_bar"
+    },
+    {
+      "path": "/audio/bgm-dam.ogg",
+      "title": "ZombieAmbient (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "dam_edge"
+    },
+    {
+      "path": "/audio/bgm-meme.ogg",
+      "title": "GOAT (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "meme_chapel"
+    },
+    {
+      "path": "/audio/bgm-voice-booth.ogg",
+      "title": "Dead Buried and Cold (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "voice_booth"
+    },
+    {
+      "path": "/audio/bgm-kitchen.ogg",
+      "title": "They Came By Boat (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "soup_kitchen"
+    },
+    {
+      "path": "/audio/bgm-archive.ogg",
+      "title": "Catacomb (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-music",
+      "mood": "archive_vault"
+    },
+    {
+      "path": "/audio/bgm-radio.ogg",
+      "title": "Catacomb alt (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-music",
+      "mood": "radio_tower"
+    },
+    {
+      "path": "/audio/bgm-market.ogg",
+      "title": "Brightwood (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-music",
+      "mood": "market_lane"
+    },
+    {
+      "path": "/audio/bgm-romance.ogg",
+      "title": "Earth Is All We Have (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "spawn_rim"
+    },
+    {
+      "path": "/audio/bgm-chaos.ogg",
+      "title": "deathly_ambience remix (full bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/ambient-ish-stuff",
+      "mood": "spare"
+    },
+    {
+      "path": "/audio/bgm-void.ogg",
+      "title": "Dark Blue (bake)",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/oves-essential-game-audio-pack-collection-160-files-updated",
+      "mood": "spare"
+    }
+  ],
+  "notes": "2026-07-28: expanded soundtrack via scripts/fetch-bgm.mjs (CC0 OpenGameArt). Bakes use ffmpeg trim + fade for loop-friendly restarts in howlerBus."
+}

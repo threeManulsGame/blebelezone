@@ -1,0 +1,22 @@
+{
+  "id": "ep_nektor",
+  "title": "Роут Нектора",
+  "start": "x1",
+  "nodes": [
+    {
+      "id": "x1",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "хаи… наша линия теперь в общей тропе. не убегай в финале.",
+      "bg": "lobby",
+      "next": "x2"
+    },
+    {
+      "id": "x2",
+      "type": "end",
+      "text": "…",
+      "endingId": "ending_nektor",
+      "bg": "lobby"
+    }
+  ]
+}

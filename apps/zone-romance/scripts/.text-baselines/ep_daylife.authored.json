@@ -1,0 +1,2655 @@
+{
+  "id": "ep_daylife",
+  "title": "Обычный день Зоны",
+  "start": "dl_start",
+  "nodes": [
+    {
+      "id": "dl_start",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Последний обычный день до Бездны начинается без фанфар. Сервер ещё дышит утренним лагом, а чат уже шумит «доброе утро» — будто кто-то вручную включает свет в общем доме. Туман на краю карты не орёт. Он просто считает имена. Сегодня ты можешь успеть поговорить с людьми, пока списки не стали архивом. Это один день, который должен остаться своим — не пунктом вики, а памятью.",
+      "next": "dl_morn_0",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_morn_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Площадь миров ещё пуста от молотков. Кто-то уже спорит в чате помощников. Кто-то спит с открытым войс-каналом. Зона пахнет квасом вчерашнего ивента и пылью склада.",
+      "next": "dl_morn_1",
+      "bg": "lobby"
+    },
+    {
+      "id": "dl_morn_1",
+      "type": "say",
+      "speaker": "GoodGameIsGood",
+      "text": "Обычный день. Звучит как шутка перед Бездной. Но без обычных дней нам нечего будет помнить. Не геройствуй до обморока. Пингуй, если тяжело. Я — наставник, не пара. Граница честная.",
+      "next": "dl_morn_2",
+      "bg": "lobby"
+    },
+    {
+      "id": "dl_morn_2",
+      "type": "say",
+      "speaker": "BadChatIsBot",
+      "text": "Друг сообщает падежами наперекосяк: иди к людям. Романтики от бота не жди. Зато скажу точно — сегодня важно не пробежать день как меню.",
+      "next": "dl_morn_pick",
+      "bg": "lobby"
+    },
+    {
+      "id": "dl_morn_pick",
+      "type": "choice",
+      "text": "Куда идёшь первым делом, пока утро не сожжено спорами?",
+      "options": [
+        {
+          "text": "На склад — ящики и координаты",
+          "next": "dl_sklad_0"
+        },
+        {
+          "text": "В общагу — чай, мемы, схемы",
+          "next": "dl_obsh_0"
+        },
+        {
+          "text": "На ППЛ — споры с памятью вслух",
+          "next": "dl_ppl_0"
+        }
+      ],
+      "bg": "lobby"
+    },
+    {
+      "id": "dl_sklad_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Склад пахнет деревом, пылью и чужой ответственностью. Здесь хранят не только блоки — обещания «я приду ночью».",
+      "next": "dl_sklad_1",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_1",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Доброе утро. Даже если у тебя вечер. Список помощников короткий — каждый жест громче. Не герой. Человек, который не пропадёт из пинга.",
+      "next": "dl_sklad_2",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Схема на столе дрожит от чужого маркера. Кто-то оставил пустую рамку «на всякий случай» — как на мемориале, только здесь это про логистику чувств.",
+      "next": "dl_sklad_3",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_3",
+      "type": "say",
+      "speaker": "RusskiRibak389",
+      "text": "Со склада можно взять наблюдателя. Или тишину. Тишина сегодня дороже.",
+      "next": "dl_sklad_4",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_4",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Если поможешь — хорошо. Если просто скажешь «доброе» — тоже данные. Я учусь принимать оба типа помощи.",
+      "next": "dl_sklad_ch",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_ch",
+      "type": "choice",
+      "text": "Васикир ждёт поступок, не комплимент.",
+      "options": [
+        {
+          "text": "Сказать «доброе утро» и встать у схемы",
+          "next": "dl_sklad_a",
+          "effects": {
+            "addAffection": {
+              "vasikir": 3
+            },
+            "romanceToward": "vasikir"
+          }
+        },
+        {
+          "text": "Спросить, кого не хватает в списке",
+          "next": "dl_sklad_b",
+          "effects": {
+            "addAffection": {
+              "vasikir": 2
+            },
+            "romanceToward": "vasikir"
+          }
+        },
+        {
+          "text": "Молча разобрать ящик",
+          "next": "dl_sklad_c",
+          "effects": {
+            "addAffection": {
+              "vasikir": 1
+            },
+            "romanceToward": "vasikir"
+          }
+        }
+      ],
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_a",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Утро принято. Схема ровнее, когда рядом не пусто. Спокойной… любви ещё рано, но слово уже дрожит на языке.",
+      "next": "dl_sklad_m0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_b",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Не хватает тех, кто боится показаться недостаточно полезным. Скажи им: список — дверь, не экзамен.",
+      "next": "dl_sklad_m0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_c",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ты работаешь без речи. Васикир кивает один раз — для него это почти поэма.",
+      "next": "dl_sklad_m0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_m0",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Я сюда не геройствовать. Кошка из тайги бы сказала: свой кусок мира держат руками. Тихо рядом — тоже помощь.",
+      "next": "dl_sklad_m1",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_m1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Марта ставит ящик так, будто выравнивает биом. Пыль садится на рукава одинаково.",
+      "next": "dl_sklad_mch",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_mch",
+      "type": "choice",
+      "text": "Марта не просит спектакля.",
+      "options": [
+        {
+          "text": "Разделить тишину у ящика",
+          "next": "dl_sklad_ma",
+          "effects": {
+            "addAffection": {
+              "MartaDera": 3
+            },
+            "romanceToward": "MartaDera"
+          }
+        },
+        {
+          "text": "Спросить про раскоп без пафоса",
+          "next": "dl_sklad_mb",
+          "effects": {
+            "addAffection": {
+              "MartaDera": 2
+            },
+            "romanceToward": "MartaDera"
+          }
+        }
+      ],
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_ma",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Вот. Без героя. Двое и пыль, которая помнит имена.",
+      "next": "dl_mid_0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_sklad_mb",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Биом не обязан быть красивым, чтобы его берегли. Как люди.",
+      "next": "dl_mid_0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_obsh_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Общага гудит. Кто-то орёт мем, кто-то чинит искру, кто-то ставит чайник так, будто от этого зависит сезон.",
+      "next": "dl_obsh_1",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_1",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "БЛЯ НЕ ЛЕЗЬ НА КРЫШУ БЕЗ СВИТЕРА. Я не мама. Я знаю, кто простыл и ныл в чат. Садись. Ешь. Потом спасай мир.",
+      "next": "dl_obsh_2",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_2",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Пу-пу-пу… окрошка на столе. Если стыдно брать — тем более бери. Еда = забота без короны.",
+      "next": "dl_obsh_3",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_3",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Курва, тут шумно. Могу выключить яд. Не сдох. Хорошо. Садись, если не боишься тишины.",
+      "next": "dl_obsh_4",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_4",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Я учусь быть равной, не няней сезона. Если будешь «ребёнком» — сорвусь. Если партнёром — останусь.",
+      "next": "dl_obsh_ch",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_ch",
+      "type": "choice",
+      "text": "Ложка протягивает заботу как равенство.",
+      "options": [
+        {
+          "text": "Сесть и принять еду как партнёрство",
+          "next": "dl_obsh_a",
+          "effects": {
+            "addAffection": {
+              "lozhka": 3
+            },
+            "romanceToward": "lozhka"
+          }
+        },
+        {
+          "text": "Пошутить про окрошку и котов на равных",
+          "next": "dl_obsh_b",
+          "effects": {
+            "addAffection": {
+              "lozhka": 2
+            },
+            "romanceToward": "lozhka"
+          }
+        },
+        {
+          "text": "Спросить, кого она хочет отпустить",
+          "next": "dl_obsh_c",
+          "effects": {
+            "addAffection": {
+              "lozhka": 2
+            },
+            "romanceToward": "lozhka"
+          }
+        }
+      ],
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_a",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Не ребёнок. Свой. Коты — эксперты по равенству — одобряют.",
+      "next": "dl_obsh_ap0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_b",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Окрошка святое. Коты святее. Ты нормальный.",
+      "next": "dl_obsh_ap0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_c",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Всех и никого. Отпускать страшнее Бездны.",
+      "next": "dl_obsh_ap0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_ap0",
+      "type": "say",
+      "speaker": "Apollon_Grief",
+      "text": "Агентство чувств: внеочередное собрание. Я оптимизировал шум как баг. Не вышло. Ты — accepted technical debt. В хорошем смысле.",
+      "next": "dl_obsh_ap1",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_ap1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Аполлон снимает воображаемые очки важности. Остаётся человек с блокнотом, где вместо метрик — имена.",
+      "next": "dl_obsh_apch",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_apch",
+      "type": "choice",
+      "text": "Скрипт ломается.",
+      "options": [
+        {
+          "text": "Принять неэффективную близость",
+          "next": "dl_obsh_apa",
+          "effects": {
+            "addAffection": {
+              "Apollon_Grief": 2
+            },
+            "romanceToward": "Apollon_Grief"
+          }
+        },
+        {
+          "text": "Сказать, что баги бывают тёплыми",
+          "next": "dl_obsh_apb",
+          "effects": {
+            "addAffection": {
+              "Apollon_Grief": 2
+            },
+            "romanceToward": "Apollon_Grief"
+          }
+        }
+      ],
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_apa",
+      "type": "say",
+      "speaker": "Apollon_Grief",
+      "text": "Метрики плачут. Я — нет.",
+      "next": "dl_mid_0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_obsh_apb",
+      "type": "say",
+      "speaker": "Apollon_Grief",
+      "text": "В отчёт не пойдёт. В сердце — да.",
+      "next": "dl_mid_0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_ppl_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "ППЛ гудит. Сезоны спорят с памятью вслух. Мемориал держит глупые таблички рядом с вещами, которые держали сезон.",
+      "next": "dl_ppl_1",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_1",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "В капсулу времени это тоже пойдёт. Не поза — архив. Скажи прямо, без мемного щита — кадр будет честнее.",
+      "next": "dl_ppl_2",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_2",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "ТЫ СВОЙ НА ПЛОЩАДИ. …шёпотом: даже если капс — броня. Громко — только чтобы вернуть.",
+      "next": "dl_ppl_3",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_3",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Доброе утро можно сказать вечером. Главное — кому. Чату или тебе.",
+      "next": "dl_ppl_4",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Кто-то оставил у мемориала пустую рамку. Смех здесь — тоже уважение.",
+      "next": "dl_ppl_ch",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_ch",
+      "type": "choice",
+      "text": "Кракен ждёт кадр без брони.",
+      "options": [
+        {
+          "text": "Сказать прямо: хочу остаться в кадре",
+          "next": "dl_ppl_a",
+          "effects": {
+            "addAffection": {
+              "Crackenfog": 3
+            },
+            "romanceToward": "Crackenfog"
+          }
+        },
+        {
+          "text": "Попросить «доброе утро» без иронии",
+          "next": "dl_ppl_b",
+          "effects": {
+            "addAffection": {
+              "Crackenfog": 2
+            },
+            "romanceToward": "Crackenfog"
+          }
+        },
+        {
+          "text": "Спросить, что он боится не успеть",
+          "next": "dl_ppl_c",
+          "effects": {
+            "addAffection": {
+              "Crackenfog": 2
+            },
+            "romanceToward": "Crackenfog"
+          }
+        }
+      ],
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_a",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Принято. Без вспышки. Ты в капсуле, пока сезон жив.",
+      "next": "dl_ppl_n0",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_b",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Доброе утро. Тебе, не чату.",
+      "next": "dl_ppl_n0",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_c",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Лица, что уйдут молча. Поэтому щёлкаю даже когда смешно.",
+      "next": "dl_ppl_n0",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_n0",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "На площади шумно. Внутри можно тише. Внутренняя тишина не требует капса — только чтобы услышали без отчёта.",
+      "next": "dl_ppl_n1",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_n1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ветер с края карты приносит запах тумана. Ноксикли не повышает голос — и от этого слышнее.",
+      "next": "dl_ppl_nch",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_nch",
+      "type": "choice",
+      "text": "Тишина как жест.",
+      "options": [
+        {
+          "text": "Слушать дольше обычного",
+          "next": "dl_ppl_na",
+          "effects": {
+            "addAffection": {
+              "Noxikly": 3
+            },
+            "romanceToward": "Noxikly"
+          }
+        },
+        {
+          "text": "Сказать одно честное слово",
+          "next": "dl_ppl_nb",
+          "effects": {
+            "addAffection": {
+              "Noxikly": 2
+            },
+            "romanceToward": "Noxikly"
+          }
+        }
+      ],
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_na",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Слышишь. Хватит на эфир.",
+      "next": "dl_mid_0",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_ppl_nb",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Одного слова хватило.",
+      "next": "dl_mid_0",
+      "bg": "ppl_plaza"
+    },
+    {
+      "id": "dl_mid_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Полдень собирает тропы. На разметке спорят про Cobblemon. У строителей Bioshock — язык желания подводного города, не копия. У портала воронка ждёт имени. Масонская ложа шутит жёстче и строит точнее.",
+      "next": "dl_mid_1",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_mid_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ты уже не гость утра. У тебя есть якорь — склад, общага или ППЛ. Теперь день просит проект: не квест-маркер, а общий смысл.",
+      "next": "dl_stroll_0",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_stroll_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Между утром и полуденным спором есть зазор — десять минут, когда Зона ещё не требует отчёта. Можно успеть стать чуть ближе к чужому ритму дня.",
+      "next": "dl_stroll_pick",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_stroll_pick",
+      "type": "choice",
+      "text": "Куда свернуть, пока чат не сожрал день?",
+      "options": [
+        {
+          "text": "В Wulfus Store — таблички и тихое «ты свой»",
+          "next": "dl_sw_0"
+        },
+        {
+          "text": "На кафедру обхода — рендер без яда",
+          "next": "dl_sc_0"
+        },
+        {
+          "text": "К радиовышке — эхо опенинга",
+          "next": "dl_sr_0"
+        }
+      ],
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_sw_0",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "ДОБРОГО ВРЕМЕНИ. Не покупай ничего — просто постой. Иногда это важнее скидки.",
+      "next": "dl_sw_1",
+      "bg": "market_lane"
+    },
+    {
+      "id": "dl_sw_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Полки шуршат пакетами. За прилавком — не NPC, а человек, который помнит твой ник с прошлого сезона.",
+      "next": "dl_sw_2",
+      "bg": "market_lane"
+    },
+    {
+      "id": "dl_sw_2",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "…шёпотом: если сорвёшься ночью — пиши. Капс снаружи. Внутри — нормальный голос.",
+      "next": "dl_mid_pick",
+      "bg": "market_lane"
+    },
+    {
+      "id": "dl_sc_0",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Курва, опять лаг? Нет, это я нервничаю. Садись. Яд выключен. Смотри на свет в сцене — не на меня.",
+      "next": "dl_sc_1",
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_sc_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Экран мерцает. В отражении — два человека, которые не обязаны быть героями, чтобы быть рядом.",
+      "next": "dl_sc_2",
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_sc_2",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Не сдох. Хорошо. Повтори — не как мантру. Как обещание.",
+      "next": "dl_mid_pick",
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_sr_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "С вышки тянет мелодией опенинга — той, что когда-то допели до дрожи в голосе. Ты первый слушатель сегодня.",
+      "next": "dl_sr_1",
+      "bg": "radio_tower"
+    },
+    {
+      "id": "dl_sr_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ветер тянет ноты в сторону тумана. Где-то внизу кто-то ставит блок — ритм совпадает с битом.",
+      "next": "dl_sr_2",
+      "bg": "radio_tower"
+    },
+    {
+      "id": "dl_sr_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Если дрожит даже воздух — значит, живой. Архив любит ровное. Зона — нет.",
+      "next": "dl_mid_pick",
+      "bg": "radio_tower"
+    },
+    {
+      "id": "dl_mid_pick",
+      "type": "choice",
+      "text": "Куда несёт полдень?",
+      "options": [
+        {
+          "text": "Cobblemon-спор на разметке",
+          "next": "dl_cob_0"
+        },
+        {
+          "text": "Строители и язык Bioshock",
+          "next": "dl_bio_0"
+        },
+        {
+          "text": "Воронка у портала",
+          "next": "dl_vor_0"
+        },
+        {
+          "text": "Масонская ложа — точность и жёсткий юмор",
+          "next": "dl_mas_0"
+        }
+      ],
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_cob_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Разметка помнит споры сильнее блоков. Цифры на земле — будущие дома.",
+      "next": "dl_cob_1",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_cob_1",
+      "type": "say",
+      "speaker": "Ayumi_Mori",
+      "text": "Cobblemon — общий фронт. Если гну себя ради ровности мира — сегодня попробую не гнуть тебя. Держи край.",
+      "next": "dl_cob_2",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_cob_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Кто-то оставил на разметке пометку карандашом: «не срезать ради скрина».",
+      "next": "dl_cob_3",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_cob_3",
+      "type": "say",
+      "speaker": "Ayumi_Mori",
+      "text": "Господа… то есть ты. Фронт без постера.",
+      "next": "dl_cob_ch",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_cob_ch",
+      "type": "choice",
+      "text": "Фронт на двоих.",
+      "options": [
+        {
+          "text": "Встать на разметку рядом",
+          "next": "dl_cob_a",
+          "effects": {
+            "addAffection": {
+              "Ayumi_Mori": 2
+            },
+            "romanceToward": "Ayumi_Mori"
+          }
+        },
+        {
+          "text": "Спросить, где линия ломается",
+          "next": "dl_cob_b",
+          "effects": {
+            "addAffection": {
+              "Ayumi_Mori": 2
+            },
+            "romanceToward": "Ayumi_Mori"
+          }
+        }
+      ],
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_cob_a",
+      "type": "say",
+      "speaker": "Ayumi_Mori",
+      "text": "Держим. Без героя.",
+      "next": "dl_ship_0",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_cob_b",
+      "type": "say",
+      "speaker": "Ayumi_Mori",
+      "text": "Там, где стыдно просить помощи.",
+      "next": "dl_ship_0",
+      "bg": "city_grid"
+    },
+    {
+      "id": "dl_bio_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Логово строителей: щебень и устаревшие схемы. Кто-то шепчет Rapture — и имеет в виду желание спуска.",
+      "next": "dl_bio_1",
+      "bg": "builders_den"
+    },
+    {
+      "id": "dl_bio_1",
+      "type": "say",
+      "speaker": "Trepang",
+      "text": "Плотина и подводный город — разные песни одной воды. Строю, чтобы не смыло. Печеньку — потом. Сначала край.",
+      "next": "dl_bio_2",
+      "bg": "builders_den"
+    },
+    {
+      "id": "dl_bio_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На столе чертёж воронки, перечёркнутый словом «Бездна» чужим почерком.",
+      "next": "dl_bio_3",
+      "bg": "builders_den"
+    },
+    {
+      "id": "dl_bio_3",
+      "type": "say",
+      "speaker": "Trepang",
+      "text": "Страх в общем плане — данные. Bioshock бы понял.",
+      "next": "dl_bio_ch",
+      "bg": "builders_den"
+    },
+    {
+      "id": "dl_bio_ch",
+      "type": "choice",
+      "text": "Край воды.",
+      "options": [
+        {
+          "text": "Взять край схемы вдвоём",
+          "next": "dl_bio_a",
+          "effects": {
+            "addAffection": {
+              "Trepang": 2
+            },
+            "romanceToward": "Trepang"
+          }
+        },
+        {
+          "text": "Признать страх спуска",
+          "next": "dl_bio_b",
+          "effects": {
+            "addAffection": {
+              "Trepang": 2
+            },
+            "romanceToward": "Trepang"
+          }
+        }
+      ],
+      "bg": "builders_den"
+    },
+    {
+      "id": "dl_bio_a",
+      "type": "say",
+      "speaker": "Trepang",
+      "text": "Шерсть и тепло без шутки.",
+      "next": "dl_ship_0",
+      "bg": "builders_den"
+    },
+    {
+      "id": "dl_bio_b",
+      "type": "say",
+      "speaker": "Trepang",
+      "text": "Принято. Идём не туристами.",
+      "next": "dl_ship_0",
+      "bg": "builders_den"
+    },
+    {
+      "id": "dl_vor_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "У портала воздух тоньше. Воронка на ППЛ10 звалась иначе. Кто-то сказал «Бездна» — имя прилипло.",
+      "next": "dl_vor_1",
+      "bg": "bezdna_s10"
+    },
+    {
+      "id": "dl_vor_1",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "Tenor молчит. Оба голоса здесь. Не выбирай настоящего. Ментальная опора важнее гифки.",
+      "next": "dl_vor_2",
+      "bg": "bezdna_s10"
+    },
+    {
+      "id": "dl_vor_2",
+      "type": "say",
+      "speaker": "Nektor",
+      "text": "Я злее и короче. Но я тоже здесь. Не вычёркивай половину.",
+      "next": "dl_vor_3",
+      "bg": "bezdna_s10"
+    },
+    {
+      "id": "dl_vor_3",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "Если страшно — скажи обоим. Стерео выдержит.",
+      "next": "dl_vor_ch",
+      "bg": "bezdna_s10"
+    },
+    {
+      "id": "dl_vor_ch",
+      "type": "choice",
+      "text": "Стерео без маски.",
+      "options": [
+        {
+          "text": "Принять обоих без выбора половины",
+          "next": "dl_vor_a",
+          "effects": {
+            "addAffection": {
+              "NE_nektor": 3
+            },
+            "romanceToward": "NE_nektor"
+          }
+        },
+        {
+          "text": "Мемный кивок — и сразу серьёзность",
+          "next": "dl_vor_b",
+          "effects": {
+            "addAffection": {
+              "NE_nektor": 2
+            },
+            "romanceToward": "NE_nektor"
+          }
+        }
+      ],
+      "bg": "bezdna_s10"
+    },
+    {
+      "id": "dl_vor_a",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "Стерео принято. Дыра снаружи впереди — внутри тише.",
+      "next": "dl_ship_0",
+      "bg": "bezdna_s10"
+    },
+    {
+      "id": "dl_vor_b",
+      "type": "say",
+      "speaker": "Nektor",
+      "text": "Мем принят. Теперь без маски: не бросай половину в архив.",
+      "next": "dl_ship_0",
+      "bg": "bezdna_s10"
+    },
+    {
+      "id": "dl_mas_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Масонская ложа: техническая зона. Шутят жёстче, строят точнее. Кабели и точность живее пафоса.",
+      "next": "dl_mas_1",
+      "bg": "mason_lodge"
+    },
+    {
+      "id": "dl_mas_1",
+      "type": "say",
+      "speaker": "Tz055",
+      "text": "Протокол иногда врёт связи. Я ищу обход. К тебе — короткий маршрут без лишнего.",
+      "next": "dl_mas_2",
+      "bg": "mason_lodge"
+    },
+    {
+      "id": "dl_mas_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На верстаке — деталь «для крыши», подписанная чужим ником и смайлом.",
+      "next": "dl_mas_3",
+      "bg": "mason_lodge"
+    },
+    {
+      "id": "dl_mas_3",
+      "type": "say",
+      "speaker": "Tz055",
+      "text": "Если частоты плывут — держись маяка. Сегодня маяк можешь быть ты.",
+      "next": "dl_mas_ch",
+      "bg": "mason_lodge"
+    },
+    {
+      "id": "dl_mas_ch",
+      "type": "choice",
+      "text": "Обход к живому.",
+      "options": [
+        {
+          "text": "Принять короткий маршрут",
+          "next": "dl_mas_a",
+          "effects": {
+            "addAffection": {
+              "Tz055": 2
+            },
+            "romanceToward": "Tz055"
+          }
+        },
+        {
+          "text": "Предложить свой маяк в ответ",
+          "next": "dl_mas_b",
+          "effects": {
+            "addAffection": {
+              "Tz055": 2
+            },
+            "romanceToward": "Tz055"
+          }
+        }
+      ],
+      "bg": "mason_lodge"
+    },
+    {
+      "id": "dl_mas_a",
+      "type": "say",
+      "speaker": "Tz055",
+      "text": "Пинг дошёл. Хорошо.",
+      "next": "dl_ship_0",
+      "bg": "mason_lodge"
+    },
+    {
+      "id": "dl_mas_b",
+      "type": "say",
+      "speaker": "Tz055",
+      "text": "Два маяка — уже сеть.",
+      "next": "dl_ship_0",
+      "bg": "mason_lodge"
+    },
+    {
+      "id": "dl_ship_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "День сужается к людям, с которыми история длиннее обычного чата. Туман уже знает их ники. Ты выбираешь, кого услышать глубже.",
+      "next": "dl_ship_pre",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_ship_pre",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Перед глубоким часом — короткая развилка: три биома, три темпа страха. Не обязательно заходить во все. Достаточно одного честного шага.",
+      "next": "dl_ship_pre_ch",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_ship_pre_ch",
+      "type": "choice",
+      "text": "Где прогуляться перед разговором?",
+      "options": [
+        {
+          "text": "Ледяной — слова короче",
+          "next": "dl_wb_i_0"
+        },
+        {
+          "text": "Паучий — сроки шепотом",
+          "next": "dl_wb_s_0"
+        },
+        {
+          "text": "Живой — зелень без пафоса",
+          "next": "dl_wb_l_0"
+        },
+        {
+          "text": "Сразу к людям",
+          "next": "dl_ship_1"
+        }
+      ],
+      "bg": "fog"
+    },
+    {
+      "id": "dl_wb_i_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Лёд трещит под ногами мелодией, похожей на уведомления — только честнее.",
+      "next": "dl_wb_i_1",
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_wb_i_1",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Здесь не надо кричать. Если холодно — скажи. Это не слабость. Это данные.",
+      "next": "dl_wb_i_2",
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_wb_i_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ветер режет войс-канал. Остаётся дыхание и чужой силуэт, который не исчезает.",
+      "next": "dl_ship_1",
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_wb_s_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Паутина дрожит, когда проходит игрок. Зона напоминает: всё связано, даже то, что хочется отрезать.",
+      "next": "dl_wb_s_1",
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_wb_s_1",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "Дедлайн — не монстр. Монстр — когда ты один с ним.",
+      "next": "dl_wb_s_2",
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_wb_s_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "В глубине слышен короткий смех — как гифка без Tenor, но живее.",
+      "next": "dl_ship_1",
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_wb_l_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Зелень лезет в кадр без спроса. Сезон кончается — биом всё равно тянется к свету.",
+      "next": "dl_wb_l_1",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_wb_l_1",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Не топчи ради скрина. Идём медленно. Так честнее.",
+      "next": "dl_wb_l_2",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_wb_l_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Под листьями — следы раскопа. Кто-то копал место, а не лут.",
+      "next": "dl_ship_1",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_ship_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Это не парад аватарок. Это час, после которого Бездна будет спрашивать дороже.",
+      "next": "dl_ship_pick",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_ship_pick",
+      "type": "choice",
+      "text": "С кем провести глубокий час?",
+      "options": [
+        {
+          "text": "Марта — тихая близость",
+          "next": "dl_dm_0"
+        },
+        {
+          "text": "Ложка — равенство, не опека",
+          "next": "dl_dl_0"
+        },
+        {
+          "text": "Кракен — капсула без щита",
+          "next": "dl_dc_0"
+        },
+        {
+          "text": "Ноксикли — внутренняя тишина",
+          "next": "dl_dn_0"
+        },
+        {
+          "text": "Нектор — оба голоса",
+          "next": "dl_dne_0"
+        },
+        {
+          "text": "Васикир — утро/ночь как признание",
+          "next": "dl_dv_0"
+        }
+      ],
+      "bg": "fog"
+    },
+    {
+      "id": "dl_dm_0",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Боюсь потерять контроль над планом. Пускаю редко. Если останешься — это риск, не геройство.",
+      "next": "dl_dm_1",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_dm_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Живой биом дышит громче чата. Листья шуршат, будто кто-то листает чужой список дел.",
+      "next": "dl_dm_2",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_dm_2",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Кошка из тайги не просит трофеев. Только чтобы её кусок мира не топтали ради скрина.",
+      "next": "dl_dm_3",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_dm_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Марта смотрит не на тебя — на линию горизонта, где заканчивается её власть и начинается доверие.",
+      "next": "dl_dm_4",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_dm_4",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Если скажешь «не заберу план» — я услышу. Если молча встанешь у края — тоже.",
+      "next": "dl_dm_ch",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_dm_ch",
+      "type": "choice",
+      "text": "Что ответишь тишине Марты?",
+      "options": [
+        {
+          "text": "«Не заберу план — войду в него»",
+          "next": "dl_dm_a",
+          "effects": {
+            "addAffection": {
+              "MartaDera": 4
+            },
+            "romanceToward": "MartaDera"
+          }
+        },
+        {
+          "text": "Держать край биома молча",
+          "next": "dl_dm_b",
+          "effects": {
+            "addAffection": {
+              "MartaDera": 3
+            },
+            "romanceToward": "MartaDera"
+          }
+        }
+      ],
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_dm_a",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Добро пожаловать в мой кусок мира.",
+      "next": "dl_eve_0",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_dm_b",
+      "type": "say",
+      "speaker": "MartaDera",
+      "text": "Молчание — тоже близость.",
+      "next": "dl_eve_0",
+      "bg": "living_biome"
+    },
+    {
+      "id": "dl_dl_0",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Устала быть мамой сезону. Хочу быть равной.",
+      "next": "dl_dl_1",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_dl_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Общага пахнет окрошкой. Ложка смотрит жёстко — и вдруг мягко.",
+      "next": "dl_dl_2",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_dl_2",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Коты свидетели. Рука — не корона.",
+      "next": "dl_dl_ch",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_dl_ch",
+      "type": "choice",
+      "text": "Как держать равенство?",
+      "options": [
+        {
+          "text": "Попросить отпустить «детей» и взять за руку",
+          "next": "dl_dl_a",
+          "effects": {
+            "addAffection": {
+              "lozhka": 4
+            },
+            "romanceToward": "lozhka"
+          }
+        },
+        {
+          "text": "Разделить список забот пополам",
+          "next": "dl_dl_b",
+          "effects": {
+            "addAffection": {
+              "lozhka": 3
+            },
+            "romanceToward": "lozhka"
+          }
+        }
+      ],
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_dl_a",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Ладно. Партнёрство.",
+      "next": "dl_eve_0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_dl_b",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Пополам — любовь без пафоса.",
+      "next": "dl_eve_0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_dc_0",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Прячусь за мемами, когда пинг падает. Скажи прямо — отвечу прямо.",
+      "next": "dl_dc_1",
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_dc_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ивент-сцена пуста. Только эхо чужих ролей.",
+      "next": "dl_dc_2",
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_dc_2",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Капсула не просит позы. Просит честности.",
+      "next": "dl_dc_ch",
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_dc_ch",
+      "type": "choice",
+      "text": "Прямой кадр.",
+      "options": [
+        {
+          "text": "«Останься, когда пинг упадёт»",
+          "next": "dl_dc_a",
+          "effects": {
+            "addAffection": {
+              "Crackenfog": 4
+            },
+            "romanceToward": "Crackenfog"
+          }
+        },
+        {
+          "text": "Фото без фильтра — только вы двое",
+          "next": "dl_dc_b",
+          "effects": {
+            "addAffection": {
+              "Crackenfog": 3
+            },
+            "romanceToward": "Crackenfog"
+          }
+        }
+      ],
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_dc_a",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Останусь. Доброе утро на всю ночь.",
+      "next": "dl_eve_0",
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_dc_b",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Кадр в капсуле — уже с тобой.",
+      "next": "dl_eve_0",
+      "bg": "event_stage"
+    },
+    {
+      "id": "dl_dn_0",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Шум бьёт по внутреннему. Доверишь провал броска — доверю тишину.",
+      "next": "dl_dn_1",
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_dn_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ледяной биом кусает сквозь шейдеры. Слова короче и честнее.",
+      "next": "dl_dn_2",
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_dn_2",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Капс для отчётов. Для тебя — шёпот.",
+      "next": "dl_dn_ch",
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_dn_ch",
+      "type": "choice",
+      "text": "Тишина как договор.",
+      "options": [
+        {
+          "text": "Признать провал без капса",
+          "next": "dl_dn_a",
+          "effects": {
+            "addAffection": {
+              "Noxikly": 4
+            },
+            "romanceToward": "Noxikly"
+          }
+        },
+        {
+          "text": "Сесть и молчать вместе",
+          "next": "dl_dn_b",
+          "effects": {
+            "addAffection": {
+              "Noxikly": 3
+            },
+            "romanceToward": "Noxikly"
+          }
+        }
+      ],
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_dn_a",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Провал принят. Ты слышишь — сезон жив.",
+      "next": "dl_eve_0",
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_dn_b",
+      "type": "say",
+      "speaker": "Noxikly",
+      "text": "Молчание на двоих громче отчёта.",
+      "next": "dl_eve_0",
+      "bg": "ice_biome"
+    },
+    {
+      "id": "dl_dne_0",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "Нас двое. Оба помнят Зону. Выберешь одного — второй уйдёт в архив раньше тумана.",
+      "next": "dl_dne_1",
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_dne_1",
+      "type": "say",
+      "speaker": "Nektor",
+      "text": "Я злее. Но я тоже здесь.",
+      "next": "dl_dne_2",
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_dne_2",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "Стерео — не баг. Это целость.",
+      "next": "dl_dne_ch",
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_dne_ch",
+      "type": "choice",
+      "text": "Целое без половины.",
+      "options": [
+        {
+          "text": "«Вы оба — и этого достаточно»",
+          "next": "dl_dne_a",
+          "effects": {
+            "addAffection": {
+              "NE_nektor": 4
+            },
+            "romanceToward": "NE_nektor"
+          }
+        },
+        {
+          "text": "Обнять стерео без гифки",
+          "next": "dl_dne_b",
+          "effects": {
+            "addAffection": {
+              "NE_nektor": 3
+            },
+            "romanceToward": "NE_nektor"
+          }
+        }
+      ],
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_dne_a",
+      "type": "say",
+      "speaker": "NE_nektor",
+      "text": "Стерео держится.",
+      "next": "dl_eve_0",
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_dne_b",
+      "type": "say",
+      "speaker": "Nektor",
+      "text": "Без Tenor. Просто мы.",
+      "next": "dl_eve_0",
+      "bg": "spider_biome"
+    },
+    {
+      "id": "dl_dv_0",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "«Доброе утро» и «спокойной ночи» — способ сказать: ты в списке живых. Сегодня — как любовь, не логистика.",
+      "next": "dl_dv_1",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "dl_dv_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Чат помощников пуст от ролей и полон смысла.",
+      "next": "dl_dv_2",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "dl_dv_2",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Схема на ППЛ не согреет. Ты — можешь.",
+      "next": "dl_dv_ch",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "dl_dv_ch",
+      "type": "choice",
+      "text": "Ритуал становится признанием.",
+      "options": [
+        {
+          "text": "«Спокойной любви» всерьёз",
+          "next": "dl_dv_a",
+          "effects": {
+            "addAffection": {
+              "vasikir": 4
+            },
+            "romanceToward": "vasikir"
+          }
+        },
+        {
+          "text": "Вписать себя не как ресурс",
+          "next": "dl_dv_b",
+          "effects": {
+            "addAffection": {
+              "vasikir": 3
+            },
+            "romanceToward": "vasikir"
+          }
+        }
+      ],
+      "bg": "helper_chat"
+    },
+    {
+      "id": "dl_dv_a",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Спокойной любви. Не в таблицу — в себя.",
+      "next": "dl_eve_0",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "dl_dv_b",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Ты не строка. Ты причина списка.",
+      "next": "dl_eve_0",
+      "bg": "helper_chat"
+    },
+    {
+      "id": "dl_eve_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Вечер делает чат тише. Ещё есть место для коротких правд — тех, кто держит сезон руками и шутками.",
+      "next": "dl_quiet_0",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Кто-то на ППЛ спорит о цвете таблички. Спор мелкий — а значит, сезон ещё жив.",
+      "next": "dl_quiet_1",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_1",
+      "type": "say",
+      "speaker": "GoodGameIsGood",
+      "text": "Не лезь в каждый конфликт. Но если слышишь, как трещит человек — подойди. Без лекции.",
+      "next": "dl_quiet_2",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На крыше общаги мигает строка «доброй ночи». Её поставили не ботом — Васикиром, вручную.",
+      "next": "dl_quiet_3",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_3",
+      "type": "say",
+      "speaker": "BadChatIsBot",
+      "text": "Друг сообщает: падежи кривые, но смысл — «не уходи».",
+      "next": "dl_quiet_4",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "У портала воронка гудит басом. Имя «Бездна» звучит как шутка, пока не станет завтрашним утром.",
+      "next": "dl_quiet_5",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_5",
+      "type": "say",
+      "speaker": "Trepang",
+      "text": "Плотина держит. Мы тоже. Печенька — после.",
+      "next": "dl_quiet_6",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_6",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "В масонской ложе смеются над кабелем, который опять перекручен. Смех грубый — и надёжный.",
+      "next": "dl_quiet_7",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_7",
+      "type": "say",
+      "speaker": "Ayumi_Mori",
+      "text": "Линия на земле ровная. Неровная только я, когда стыдно просить помощи.",
+      "next": "dl_quiet_8",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_8",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Снег на разметке тает от факела. Кто-то идёт домой медленно — не из-за лага.",
+      "next": "dl_quiet_9",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_9",
+      "type": "say",
+      "speaker": "Crackenfog",
+      "text": "Щёлк. Ещё кадр. Не для капсулы — для нас.",
+      "next": "dl_quiet_10",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_10",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Войс пустеет по одному. Это не поражение — это люди, которые наконец едят.",
+      "next": "dl_quiet_11",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_11",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Пу-пу-пу… если голоден — приходи. Дверь не закрыта.",
+      "next": "dl_quiet_12",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_12",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Туман на краю карты не атакует. Он ждёт, пока вы договоритесь, что останется после.",
+      "next": "dl_quiet_13",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_13",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "ТЫ СВОЙ. На ночь — тише. Но всё ещё свой.",
+      "next": "dl_quiet_14",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_14",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Где-то в лесу трещит костёр Соли. Далеко — но слышно, как благодарность.",
+      "next": "dl_quiet_15",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_15",
+      "type": "say",
+      "speaker": "Mel",
+      "text": "Слов мало. Ночь длинная. Я останусь в чате — без слов, если надо.",
+      "next": "dl_quiet_16",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_16",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ты ловишь себя на том, что запоминаешь не координаты — смех, который был час назад.",
+      "next": "dl_quiet_17",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_17",
+      "type": "say",
+      "speaker": "Oniscidea",
+      "text": "Если не спится — пиши. Не обещаю мудрости. Обещаю ответ.",
+      "next": "dl_quiet_18",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_18",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "День ещё не капсула. Но уже тяжелеет в кармане — как булыжник, который не бросают, потому что в нём чужое тепло и твой собственный страх, что завтра будет поздно.",
+      "next": "dl_quiet_19",
+      "bg": "night"
+    },
+    {
+      "id": "dl_quiet_19",
+      "type": "say",
+      "speaker": "RusskiRibak389",
+      "text": "Холодно. Если что — склад открыт. Мало слов. Много смысла.",
+      "next": "dl_eve_1",
+      "bg": "night"
+    },
+    {
+      "id": "dl_eve_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Паучий биом шепчет сроками. Живой — зеленью. Ледяной — холодом. Ты выбираешь один короткий костёр.",
+      "next": "dl_eve_pick",
+      "bg": "night"
+    },
+    {
+      "id": "dl_eve_pick",
+      "type": "choice",
+      "text": "С кем пересечься на закате?",
+      "options": [
+        {
+          "text": "Соль у костра",
+          "next": "dl_cs_0"
+        },
+        {
+          "text": "Вульфус — капс и шёпот",
+          "next": "dl_cw_0"
+        },
+        {
+          "text": "Катансер — без яда",
+          "next": "dl_cc_0"
+        },
+        {
+          "text": "Капиал — окрошка",
+          "next": "dl_ck_0"
+        },
+        {
+          "text": "Mel — мало слов",
+          "next": "dl_cm_0"
+        },
+        {
+          "text": "Мэйси — пульс",
+          "next": "dl_cmy_0"
+        },
+        {
+          "text": "Сегик — остаться когда страшно",
+          "next": "dl_csg_0"
+        },
+        {
+          "text": "Сразу к ночи у тумана",
+          "next": "dl_night_0"
+        }
+      ],
+      "bg": "night"
+    },
+    {
+      "id": "dl_cs_0",
+      "type": "say",
+      "speaker": "GrusianSalt",
+      "text": "Место у костра свободно. Děkuji заранее — не за еду. За то, что не бежишь от тишины.",
+      "next": "dl_cs_1",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cs_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Дым и хвоя. Соль не торопит — у костра время течёт иначе, чем в чате помощников.",
+      "next": "dl_cs_2",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cs_2",
+      "type": "say",
+      "speaker": "GrusianSalt",
+      "text": "Коротко: рад, что ты тут. Длинно — не умею. Поэтому сажусь ближе.",
+      "next": "dl_cs_ch",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cs_ch",
+      "type": "choice",
+      "text": "Костёр Соли.",
+      "options": [
+        {
+          "text": "Сесть и принять тишину",
+          "next": "dl_cs_a",
+          "effects": {
+            "addAffection": {
+              "GrusianSalt": 2
+            },
+            "romanceToward": "GrusianSalt"
+          }
+        },
+        {
+          "text": "Промолчать — но остаться",
+          "next": "dl_cs_b",
+          "effects": {
+            "addAffection": {
+              "GrusianSalt": 1
+            },
+            "romanceToward": "GrusianSalt"
+          }
+        }
+      ],
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cs_a",
+      "type": "say",
+      "speaker": "GrusianSalt",
+      "text": "Děkuji. Хватило.",
+      "next": "dl_night_0",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cs_b",
+      "type": "say",
+      "speaker": "GrusianSalt",
+      "text": "Кивнуть — слов не надо",
+      "next": "dl_night_0",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cw_0",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "ТЫ СВОЙ. …шёпотом: даже когда сезон орёт «архив».",
+      "next": "dl_cw_1",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cw_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Лес принимает громкость как погоду — то капс, то шёпот, и оба настоящие.",
+      "next": "dl_cw_2",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cw_2",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "Если забудешь — приди снова. Табличка не забудет за тебя.",
+      "next": "dl_cw_ch",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cw_ch",
+      "type": "choice",
+      "text": "Капс как броня.",
+      "options": [
+        {
+          "text": "Шёпотом: «и ты свой»",
+          "next": "dl_cw_a",
+          "effects": {
+            "addAffection": {
+              "Wulfus": 2
+            },
+            "romanceToward": "Wulfus"
+          }
+        },
+        {
+          "text": "Промолчать — но остаться",
+          "next": "dl_cw_b",
+          "effects": {
+            "addAffection": {
+              "Wulfus": 1
+            },
+            "romanceToward": "Wulfus"
+          }
+        }
+      ],
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cw_a",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "Редкость. Ценю.",
+      "next": "dl_night_0",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cw_b",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "Сжать плечо — без слов",
+      "next": "dl_night_0",
+      "bg": "forest"
+    },
+    {
+      "id": "dl_cc_0",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Курва. Яд можно выключить. Сядь. Не сдох. Хорошо.",
+      "next": "dl_cc_1",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_cc_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Общага на секунду перестаёт орать — редкий бафф, который не пишут в патчноуте.",
+      "next": "dl_cc_2",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_cc_2",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Не геройствуй. Просто дыши. Я рядом — не как спаситель. Как сосед.",
+      "next": "dl_cc_ch",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_cc_ch",
+      "type": "choice",
+      "text": "Без яда.",
+      "options": [
+        {
+          "text": "Сесть молча",
+          "next": "dl_cc_a",
+          "effects": {
+            "addAffection": {
+              "Catanser": 2
+            },
+            "romanceToward": "Catanser"
+          }
+        },
+        {
+          "text": "Сказать «спасибо» — без сарказма",
+          "next": "dl_cc_b",
+          "effects": {
+            "addAffection": {
+              "Catanser": 1
+            },
+            "romanceToward": "Catanser"
+          }
+        }
+      ],
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_cc_a",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Не сдох. И ты тоже.",
+      "next": "dl_night_0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_cc_b",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Не сдох. И ты тоже.",
+      "next": "dl_night_0",
+      "bg": "obshaga"
+    },
+    {
+      "id": "dl_ck_0",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Пу-пу-пу… без щита: еда = забота. Окрошка на двоих.",
+      "next": "dl_ck_1",
+      "bg": "soup_kitchen"
+    },
+    {
+      "id": "dl_ck_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Специи бьют в нос. Красные уши — не стыд, а знак, что ты ещё чувствуешь.",
+      "next": "dl_ck_2",
+      "bg": "soup_kitchen"
+    },
+    {
+      "id": "dl_ck_2",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Ешь медленно. Сезон торопится. Мы — нет.",
+      "next": "dl_ck_ch",
+      "bg": "soup_kitchen"
+    },
+    {
+      "id": "dl_ck_ch",
+      "type": "choice",
+      "text": "Забота без шутки.",
+      "options": [
+        {
+          "text": "Принять миску",
+          "next": "dl_ck_a",
+          "effects": {
+            "addAffection": {
+              "Kapial": 2
+            },
+            "romanceToward": "Kapial"
+          }
+        },
+        {
+          "text": "Промолчать — но остаться",
+          "next": "dl_ck_b",
+          "effects": {
+            "addAffection": {
+              "Kapial": 1
+            },
+            "romanceToward": "Kapial"
+          }
+        }
+      ],
+      "bg": "soup_kitchen"
+    },
+    {
+      "id": "dl_ck_a",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Квасу нет. Тепла хватает.",
+      "next": "dl_night_0",
+      "bg": "soup_kitchen"
+    },
+    {
+      "id": "dl_ck_b",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Поделиться последним огурцом",
+      "next": "dl_night_0",
+      "bg": "soup_kitchen"
+    },
+    {
+      "id": "dl_cm_0",
+      "type": "say",
+      "speaker": "Mel",
+      "text": "Слов мало. Сегодня длиннее: ты не обязан заполнять тишину. Достаточно быть.",
+      "next": "dl_cm_1",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_cm_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Туман у края карты дышит медленно — как человек, который наконец выдохнул.",
+      "next": "dl_cm_2",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_cm_2",
+      "type": "say",
+      "speaker": "Mel",
+      "text": "Пойо бы кивнул. Я киваю за двоих.",
+      "next": "dl_cm_ch",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_cm_ch",
+      "type": "choice",
+      "text": "Тяжёлые слова.",
+      "options": [
+        {
+          "text": "Поблагодарить за фразу",
+          "next": "dl_cm_a",
+          "effects": {
+            "addAffection": {
+              "Mel": 2
+            },
+            "romanceToward": "Mel"
+          }
+        },
+        {
+          "text": "Промолчать — но остаться",
+          "next": "dl_cm_b",
+          "effects": {
+            "addAffection": {
+              "Mel": 1
+            },
+            "romanceToward": "Mel"
+          }
+        }
+      ],
+      "bg": "fog"
+    },
+    {
+      "id": "dl_cm_a",
+      "type": "say",
+      "speaker": "Mel",
+      "text": "Сказано. Хватит на ночь.",
+      "next": "dl_night_0",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_cm_b",
+      "type": "say",
+      "speaker": "Mel",
+      "text": "Обнять — коротко, без речи",
+      "next": "dl_night_0",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_cmy_0",
+      "type": "say",
+      "speaker": "DoctorMaysi",
+      "text": "Лечу всех. Себя — никогда. Посмотри на пульс: скажи, что он нормальный рядом с тобой.",
+      "next": "dl_cmy_1",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_cmy_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Склад пахнет антисептиком и остывшим чаем — запах чужих ночных смен.",
+      "next": "dl_cmy_2",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_cmy_2",
+      "type": "say",
+      "speaker": "DoctorMaysi",
+      "text": "Если соврёшь — услышу. Если правда — тоже. Оба варианта лучше, чем молчание.",
+      "next": "dl_cmy_ch",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_cmy_ch",
+      "type": "choice",
+      "text": "Пульс.",
+      "options": [
+        {
+          "text": "Взять запястье и подтвердить",
+          "next": "dl_cmy_a",
+          "effects": {
+            "addAffection": {
+              "DoctorMaysi": 2
+            },
+            "romanceToward": "DoctorMaysi"
+          }
+        },
+        {
+          "text": "Промолчать — но остаться",
+          "next": "dl_cmy_b",
+          "effects": {
+            "addAffection": {
+              "DoctorMaysi": 1
+            },
+            "romanceToward": "DoctorMaysi"
+          }
+        }
+      ],
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_cmy_a",
+      "type": "say",
+      "speaker": "DoctorMaysi",
+      "text": "Нормальный. Можно дальше.",
+      "next": "dl_night_0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_cmy_b",
+      "type": "say",
+      "speaker": "DoctorMaysi",
+      "text": "Сказать: «бьётся так же, как у тебя»",
+      "next": "dl_night_0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_csg_0",
+      "type": "say",
+      "speaker": "segik",
+      "text": "Несмелость пишет крупные буквы. Но могу остаться, если страшно.",
+      "next": "dl_csg_1",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_csg_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "У склада тень длиннее человека — и всё равно короче, чем ночь впереди.",
+      "next": "dl_csg_2",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_csg_2",
+      "type": "say",
+      "speaker": "segik",
+      "text": "Не уйду первым. Обещаю. Без капса.",
+      "next": "dl_csg_ch",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_csg_ch",
+      "type": "choice",
+      "text": "Верность без крика.",
+      "options": [
+        {
+          "text": "Остаться рядом",
+          "next": "dl_csg_a",
+          "effects": {
+            "addAffection": {
+              "segik": 2
+            },
+            "romanceToward": "segik"
+          }
+        },
+        {
+          "text": "Промолчать — но остаться",
+          "next": "dl_csg_b",
+          "effects": {
+            "addAffection": {
+              "segik": 1
+            },
+            "romanceToward": "segik"
+          }
+        }
+      ],
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_csg_a",
+      "type": "say",
+      "speaker": "segik",
+      "text": "Остаюсь. Без громких слов.",
+      "next": "dl_night_0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_csg_b",
+      "type": "say",
+      "speaker": "segik",
+      "text": "Написать «я тут» — в общий чат",
+      "next": "dl_night_0",
+      "bg": "sklad"
+    },
+    {
+      "id": "dl_night_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Ночь. Туман лижет белые списки. Он не злой — он заканчивает сезоны. Ещё один жест, и день станет капсулой.",
+      "next": "dl_night_1",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_night_1",
+      "type": "say",
+      "speaker": "Oniscidea",
+      "text": "Сладких снов можно делить. Напиши в три часа — отвечу. Даже если боюсь разбудить страх обратно.",
+      "next": "dl_night_pick",
+      "bg": "night"
+    },
+    {
+      "id": "dl_night_pick",
+      "type": "choice",
+      "text": "Последний жест ночи.",
+      "options": [
+        {
+          "text": "Держать булыжник с Рыбаком",
+          "next": "dl_nr",
+          "effects": {
+            "addAffection": {
+              "RusskiRibak389": 2
+            },
+            "romanceToward": "RusskiRibak389"
+          }
+        },
+        {
+          "text": "Обещать Терре ответ в три часа",
+          "next": "dl_no",
+          "effects": {
+            "addAffection": {
+              "Oniscidea": 2
+            },
+            "romanceToward": "Oniscidea"
+          }
+        },
+        {
+          "text": "Просто слушать туман",
+          "next": "dl_finale_0"
+        }
+      ],
+      "bg": "fog"
+    },
+    {
+      "id": "dl_nr",
+      "type": "say",
+      "speaker": "RusskiRibak389",
+      "text": "Холодно. Вдвоём теплее. Мало слов. Хватит.",
+      "next": "dl_finale_0",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_no",
+      "type": "say",
+      "speaker": "Oniscidea",
+      "text": "Тогда до трёх. И после.",
+      "next": "dl_finale_0",
+      "bg": "night"
+    },
+    {
+      "id": "dl_finale_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "День складывается в капсулу: Cobblemon-споры, Bioshock-желание, имя воронки, чужие схемы и свои страхи. Завтра — склад и Бездна. Списки ещё можно договорить. Обычность вдруг ощущается роскошью — потому что скоро её заберут вместе с сейвом.",
+      "next": "dl_cap_0",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_cap_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На ППЛ кто-то ставит табличку «спасибо за сезон». Криво. Красиво.",
+      "next": "dl_cap_1",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_cap_1",
+      "type": "say",
+      "speaker": "Apollon_Grief",
+      "text": "Метрика «слёзы» не в отчёте. И слава богу.",
+      "next": "dl_cap_2",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_cap_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "В общаге гаснет экран — не сервер, просто усталость.",
+      "next": "dl_cap_3",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_cap_3",
+      "type": "say",
+      "speaker": "lozhka",
+      "text": "Не уходи с пустым желудком. И не уходи с пустым сердцем, если можешь.",
+      "next": "dl_cap_4",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_cap_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Склад затихает последним — как будто держит дыхание за всех.",
+      "next": "dl_cap_5",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_cap_5",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Спокойной… пока не скажу иначе. Ты сегодня был(а) в списке. Этого достаточно.",
+      "next": "dl_cap_6",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_cap_6",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "Туман мигает белым списком. Ты не на нём — ты здесь.",
+      "next": "dl_cap_7",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_cap_7",
+      "type": "say",
+      "speaker": "GoodGameIsGood",
+      "text": "Я горжусь не постройкой. Людьми, которые пришли обычным днём и остались людьми.",
+      "next": "dl_flash_0",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_finale_1",
+      "type": "say",
+      "speaker": "GoodGameIsGood",
+      "text": "Обычный день прожит. Спасибо, что не прошли его как меню. Я остаюсь наставником. Дальше будет тяжелее — и всё равно стоило.",
+      "next": "dl_finale_2",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_finale_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "У тебя больше живых имён в кармане — не как авы, а как характеры, которые ответили, когда было страшно. Туман запомнил, кого ты услышал.",
+      "next": "dl_end",
+      "bg": "zone_s9"
+    },
+    {
+      "id": "dl_end",
+      "type": "end",
+      "text": "Обычный день Зоны прожит по-настоящему — ссорами, едой, тишиной и чужими руками на твоей схеме. Дальше тропы, где память требует цены. Продолжение — в Бездне.",
+      "endingId": "episode_gate"
+    },
+    {
+      "id": "dl_flash_0",
+      "type": "say",
+      "speaker": "DoctorMaysi",
+      "text": "Иногда скрины непонятны, как учебник для искусствоведов. Сегодня ты — переводчик между «я справлюсь» и «мне страшно».",
+      "next": "dl_flash_b_0",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_0",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_1",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_1",
+      "type": "say",
+      "speaker": "Oniscidea",
+      "text": "Шутки для кека не отменяют готовности скинуться на сервер сердцем. Серверу — донат. Тебе — час без иронии.",
+      "next": "dl_flash_b_1",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_1",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_2",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_2",
+      "type": "say",
+      "speaker": "segik",
+      "text": "А писать можно? Можно. Особенно когда страшно. Я напишу крупно, если ты останешься читать.",
+      "next": "dl_flash_b_2",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_2",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_3",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_3",
+      "type": "say",
+      "speaker": "Tz055",
+      "text": "Частоты плывут. Обход найден — не в меню, а в твоём пинге.",
+      "next": "dl_flash_b_3",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_3",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_4",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_4",
+      "type": "say",
+      "speaker": "Mel",
+      "text": "После установки советую настроить клавиши. И дыхание. Оба ломаются, если забыть.",
+      "next": "dl_flash_b_4",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_4",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_5",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_5",
+      "type": "say",
+      "speaker": "Kapial",
+      "text": "Одна из тысячи причин остаться — чужая окрошка в общей кухне. Вторая — ты не забрал последнюю ложку.",
+      "next": "dl_flash_b_5",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_5",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_6",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_6",
+      "type": "say",
+      "speaker": "Catanser",
+      "text": "Цены на мир кусаются. На людей — тоже. Сегодня без яда. Завтра — тоже постараюсь.",
+      "next": "dl_flash_b_6",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_6",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_7",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_7",
+      "type": "say",
+      "speaker": "Wulfus",
+      "text": "Доброго времени суток. И тихого — тоже. Капс — снаружи.",
+      "next": "dl_flash_b_7",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_7",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_8",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_8",
+      "type": "say",
+      "speaker": "GrusianSalt",
+      "text": "Короткое наблюдение: костёр лучше споров. Длинное — ты не ушёл, когда стало скучно.",
+      "next": "dl_flash_b_8",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_8",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_9",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_9",
+      "type": "say",
+      "speaker": "Trepang",
+      "text": "Кривовато и коричнево — но быстро и честно. Как плотина, которую мы не сдадим архиву.",
+      "next": "dl_flash_b_9",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_9",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_10",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_10",
+      "type": "say",
+      "speaker": "Ayumi_Mori",
+      "text": "Снег как жест. Город как обещание. Ты — линия, которую не стыдно оставить на карте.",
+      "next": "dl_flash_b_10",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_10",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_11",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_11",
+      "type": "say",
+      "speaker": "Apollon_Grief",
+      "text": "ДРОЧКОА подождёт. Человек — нет. Тикет закрыт. Сердце — в работе.",
+      "next": "dl_flash_b_11",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_11",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_12",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_12",
+      "type": "say",
+      "speaker": "RusskiRibak389",
+      "text": "Погода врёт. Склад — реже. Если холодно — сядь. Булыжник потеплеет.",
+      "next": "dl_flash_b_12",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_12",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_13",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_13",
+      "type": "say",
+      "speaker": "Nektor",
+      "text": "Короче и злее: не бросай нас. Оба голоса. Слышишь?",
+      "next": "dl_flash_b_13",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_13",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_flash_14",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_14",
+      "type": "say",
+      "speaker": "BadChatIsBot",
+      "text": "Друг сообщает: падежи сломаны, смысл — нет. Но ты нужен. Это важнее грамматики.",
+      "next": "dl_flash_b_14",
+      "bg": "fog"
+    },
+    {
+      "id": "dl_flash_b_14",
+      "type": "say",
+      "speaker": "narrator",
+      "text": "На секунду день замирает — не как лаг, как кадр, который Кракен бы сохранил без фильтра.",
+      "next": "dl_finale_1",
+      "bg": "fog"
+    }
+  ]
+}

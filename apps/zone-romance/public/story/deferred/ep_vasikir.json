@@ -1,0 +1,22 @@
+{
+  "id": "ep_vasikir",
+  "title": "Роут Васикира",
+  "start": "x1",
+  "nodes": [
+    {
+      "id": "x1",
+      "type": "say",
+      "speaker": "vasikir",
+      "text": "Схема обновлена: чувства включены в общий маршрут. Увидимся у финала.",
+      "bg": "lobby",
+      "next": "x2"
+    },
+    {
+      "id": "x2",
+      "type": "end",
+      "text": "…",
+      "endingId": "ending_vasikir",
+      "bg": "lobby"
+    }
+  ]
+}

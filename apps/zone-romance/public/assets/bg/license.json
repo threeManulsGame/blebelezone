@@ -1,0 +1,29 @@
+{
+  "plates": [
+    {
+      "id": "radio_tower",
+      "source": "sklad.jpg",
+      "method": "ffmpeg crop+colorgrade remix",
+      "license": "derivative of project plate"
+    },
+    {
+      "id": "twilight_bridge",
+      "source": "dam_edge.jpg",
+      "method": "ffmpeg colorgrade remix",
+      "license": "derivative of project plate"
+    },
+    {
+      "id": "market_lane",
+      "source": "forest.jpg",
+      "method": "ffmpeg crop+colorgrade remix",
+      "license": "derivative of project plate"
+    },
+    {
+      "id": "spawn_rim",
+      "source": "night.jpg",
+      "method": "ffmpeg colorgrade remix",
+      "license": "derivative of project plate"
+    }
+  ],
+  "note": "Remix colorgraded plates for Zone Romance; not third-party stock."
+}

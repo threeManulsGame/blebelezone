@@ -1,0 +1,18 @@
+{
+  "name": "Зона: Сердце Бездны",
+  "short_name": "Зона",
+  "description": "Ромком-новелла про The Zone / PepeLand",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c1210",
+  "theme_color": "#0c1210",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

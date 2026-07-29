@@ -1,0 +1,49 @@
+{
+  "name": "zone-romance",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "serve:8080": "bash scripts/serve-forever.sh",
+    "serve:static": "node scripts/static-serve.mjs",
+    "healthcheck": "node scripts/healthcheck.mjs",
+    "ensure:serve": "bash scripts/ensure-serve.sh",
+    "test": "vitest run",
+    "validate:story": "node scripts/validate-story.mjs",
+    "validate:ru": "node scripts/validate-ru.mjs",
+    "validate:cast": "node scripts/validate-cast.mjs",
+    "assert:good-no-romance": "node scripts/assert-good-no-romance.mjs",
+    "assert:polish-metrics": "node scripts/assert-polish-metrics.mjs --all",
+    "e2e:walk": "node scripts/e2e-walk.mjs",
+    "typecheck": "tsc -b --pretty false",
+    "verify:all": "npm run typecheck && npm run lint && npm run test && npm run validate:cast && npm run validate:ru && npm run validate:story && npm run assert:polish-metrics && npm run assert:text-allowlist && npm run assert:good-no-romance && npm run e2e:walk && npm run build",
+    "assert:text-allowlist": "node scripts/check-text-allowlist.mjs --mode daylife && node scripts/check-text-allowlist.mjs --mode densify && node scripts/check-text-allowlist.mjs --mode tokens",
+    "polish:voices": "node scripts/apply-story-voice-pass.mjs && node scripts/polish-all-episodes.mjs",
+    "fetch:bgm": "node scripts/fetch-bgm.mjs",
+    "fetch:campaign-bgm": "node scripts/fetch-campaign-bgm.mjs"
+  },
+  "dependencies": {
+    "howler": "^2.2.4",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^7.0.0",
+    "@testing-library/react": "^16.3.2",
+    "@types/howler": "^2.2.13",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "jsdom": "^30.0.0",
+    "oxlint": "^1.71.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1",
+    "vitest": "^4.1.10"
+  }
+}

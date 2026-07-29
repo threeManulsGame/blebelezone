@@ -1,0 +1,22 @@
+{
+  "id": "ep_salt",
+  "title": "Роут Соли",
+  "start": "x1",
+  "nodes": [
+    {
+      "id": "x1",
+      "type": "say",
+      "speaker": "GrusianSalt",
+      "text": "Jednou — и сейчас. Моя история уже внутри Бездны. Выбери меня у сердца, если захочешь.",
+      "bg": "lobby",
+      "next": "x2"
+    },
+    {
+      "id": "x2",
+      "type": "end",
+      "text": "…",
+      "endingId": "ending_salt",
+      "bg": "lobby"
+    }
+  ]
+}
