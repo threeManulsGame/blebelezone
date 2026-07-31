@@ -8,9 +8,8 @@
 .cursor/
 .grok-fusion/
 
-# Non-game tooling and private exports
+# Non-game tooling
 tools/
-discord-export/
 
 # Python
 __pycache__/

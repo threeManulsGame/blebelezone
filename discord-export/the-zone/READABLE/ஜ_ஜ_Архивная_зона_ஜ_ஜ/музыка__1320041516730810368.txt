@@ -1,0 +1,442 @@
+# Канал: музыка__1320041516730810368
+# Источник: ஜ_ஜ_Архивная_зона_ஜ_ஜ/музыка__1320041516730810368.jsonl
+# Сообщений: 300
+
+[2024-12-21 15:00:18] eara: Queued 69 tracks from *новогодний плейлист!! ❤️‍🩹*
+[2024-12-21 15:00:33] eara: <@902429011345559593> skipped [Oh No!](<https://open.spotify.com/track/4sNwdacKyi2S26WrRtNama>) [03:02].
+[2024-12-21 15:07:32] eara:
+    Failed to play [Mama's Boy](<https://open.spotify.com/track/0b6xZk9f96N77BfmYWnQNC>), do not attempt to retry it.
+    -# `https://open.spotify.com/track/0b6xZk9f96N77BfmYWnQNC`
+    -# `Something broke when playing the track.`
+    -# `Failed to get media URL: 2000: An error occurred while decoding track token.`
+[2024-12-21 15:12:57] eara: Queued 45 tracks from *Frieren: Beyond Journey's End 葬送のフリーレン*
+[2024-12-21 15:13:03] eara: <@902429011345559593> skipped [Глаза (прилипли)](<https://open.spotify.com/track/3rCGkqE7R5Mmtt9yslxJKs>) [03:33].
+[2024-12-21 15:13:21] eara: Skipped to [Эшафот - Speed Up](<https://open.spotify.com/track/25Mvbf4IpuoLgdUQvnnlM5>) [02:31].
+[2024-12-21 15:13:25] eara: <@902429011345559593> skipped [TiK ToK](<https://open.spotify.com/track/0HPD5WQqrq7wPWR7P7Dw1i>) [03:19].
+[2024-12-21 15:13:55] eara: Skipped to [Фенибут](<https://open.spotify.com/track/77IURWILP5OmWPP1LIWKEe>) [02:43].
+[2024-12-21 15:14:06] eara: Skipped to [Друзья (Ты и я)](<https://open.spotify.com/track/3KVIs7evjHsVI05TSDTGVM>) [03:00].
+[2024-12-21 15:18:38] eara:
+    Failed to play [勇者](<https://open.spotify.com/track/0YTM7bCx451c6LQbkddy4Q>), do not attempt to retry it.
+    -# `https://open.spotify.com/track/0YTM7bCx451c6LQbkddy4Q`
+    -# `Something broke when playing the track.`
+    -# `Failed to get media URL: 2000: An error occurred while decoding track token.`
+[2024-12-21 16:32:09] eara: Queued 106 tracks from *Gaming Session*
+[2024-12-21 16:32:17] eara: <@902429011345559593> skipped [Gone, but Not Forgotten](<https://open.spotify.com/track/2iTct7Iga9vMHRgM4u6os0>) [02:33].
+[2024-12-21 16:39:56] eara:
+    Failed to play [A Beautiful Word](<https://open.spotify.com/track/1CYTatSzbHlFbGZMhdtukM>), do not attempt to retry it.
+    -# `https://open.spotify.com/track/1CYTatSzbHlFbGZMhdtukM`
+    -# `Something broke when playing the track.`
+    -# `Failed to get media URL: 2000: An error occurred while decoding track token.`
+[2024-12-21 17:19:15] eara: Queued 264 tracks from *Atmospheric | Aggressive Songs*
+[2024-12-21 17:19:34] eara: Skipped to [FLOW](<https://open.spotify.com/track/56Nc7zgFvUPPBKkKsWAhn3>) [02:16].
+[2024-12-21 17:19:42] eara: Skipped to [DOWN](<https://open.spotify.com/track/2NHfaDgpFnddAMhdJCBxUa>) [02:57].
+[2024-12-21 17:19:48] eara: Skipped to [Bass Down](<https://open.spotify.com/track/0opUpC6PLBulWKMvc4f3Id>) [02:43].
+[2024-12-21 17:19:49] eara:
+    Failed to play [Tactility](<https://open.spotify.com/track/3sAPtr9iJUKEXX7Cc2BPD0>), do not attempt to retry it.
+    -# `https://open.spotify.com/track/3sAPtr9iJUKEXX7Cc2BPD0`
+    -# `Something broke when playing the track.`
+    -# `Failed to get media URL: 2000: An error occurred while decoding track token.`
+[2024-12-21 17:20:00] eara: Skipped to [You Gotta Be](<https://open.spotify.com/track/2rvQzRYso4ZhirK3JyFeAb>) [02:56].
+[2024-12-21 17:20:19] eara: <@902429011345559593> skipped [The Rhythm](<https://open.spotify.com/track/5b5pOVg5UQ3aEhCcZ7TNEo>) [02:55].
+[2024-12-21 18:22:21] eara: Queued 10 tracks from *Аркейн*
+[2024-12-21 18:24:21] eara: Skipped to [HEAR ME](<https://open.spotify.com/track/0rD6qppNaJNGmVCzWdasNQ>) [02:02].
+[2024-12-21 18:24:30] eara: Skipped to [I'll Do It](<https://open.spotify.com/track/6aQvnEI3bLb8zWGZq2V6Z4>) [03:30].
+[2024-12-21 18:24:41] eara: Skipped to [Fake Love - Sped Up](<https://open.spotify.com/track/6zuGk0WCqVT2q1ZZwpswTZ>) [02:31].
+[2024-12-21 18:24:47] eara: Skipped to [teeth (you)](<https://open.spotify.com/track/21NGjx3wUcaeo9XaVxvZAP>) [02:01].
+[2024-12-21 18:24:58] eara: Skipped to [Phonka Española](<https://open.spotify.com/track/0NaF0Vq18YzpwRayNLeCL1>) [02:06].
+[2024-12-21 18:25:03] eara: Skipped to the next track.
+[2024-12-21 18:25:12] eara: Skipped to [ТАЙМАУТ - Remix](<https://open.spotify.com/track/31ccGiz6yWABley75baFDr>) [02:34].
+[2024-12-21 18:25:19] eara: Skipped to [Brazilian Phonk Mano](<https://open.spotify.com/track/6fazW2YcCSwJRdkoWls1FB>) [01:24].
+[2024-12-21 18:25:31] eara: Skipped to [Live Another Day](<https://open.spotify.com/track/34lfu3S4fIcKZRNXzbdbo7>) [02:13].
+[2024-12-21 18:25:36] eara: Skipped to [Excused](<https://open.spotify.com/track/1dAUBCLkCrTbiOSk8iJ12b>) [02:23].
+[2024-12-21 18:25:46] eara: Skipped to [Avalanche](<https://open.spotify.com/track/3cYiXX3FT00gfotHowLp0X>) [03:05].
+[2024-12-21 18:56:34] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider joining the eara community [here](<https://discord.gg/xKgKMAP>).
+[2024-12-21 19:11:35] eara: I was left all alone, disconnecting <t:1734808595:R>
+[2024-12-27 19:00:27] eara: I was left all alone, disconnecting <t:1735326327:R>
+[2024-12-29 16:27:50] eara: Queued 69 tracks from custom playlist [новогодний плейлист!! ❤️‍🩹](<https://open.spotify.com/playlist/01zP0vKB4LKaxHXfjvGIdz>) by чик чирик
+[2024-12-29 16:27:53] eara: (пусто / системное / только медиа)
+[2024-12-29 16:28:00] eara: <@902429011345559593> skipped [Oh No!](<https://open.spotify.com/track/4sNwdacKyi2S26WrRtNama>) [03:02].
+[2024-12-29 16:37:32] eara: <@562114870439313414> skipped [Mama's Boy](<https://open.spotify.com/track/0b6xZk9f96N77BfmYWnQNC>) [02:35].
+[2024-12-29 17:04:31] eara: <@562114870439313414> skipped [Last Christmas (Sped Up) - Last Christmas I Gave You My Heart](<https://open.spotify.com/track/3sn43tWtJ74tbjilCgr0AF>) [03:24].
+[2024-12-29 17:05:13] eara: <@562114870439313414> skipped [гугл диск](<https://open.spotify.com/track/2dThsJr5qcACTJawaBa6mA>) [02:23].
+[2025-01-10 10:30:52] Гyд: !play https://open.spotify.com/playlist/3Fl46bt04R5b4DcxHKh9qf
+[2025-01-10 10:31:48] eara: Queued 30 tracks from *Мемная музыка😳🤙*
+[2025-01-10 10:31:49] eara: (пусто / системное / только медиа)
+[2025-01-10 11:04:49] eara: I was left all alone, disconnecting <t:1736507389:R>
+[2025-01-10 11:07:52] eara: I was manually disconnected from the voice channel.
+[2025-01-18 17:43:27] eara: Queued 10 tracks from *Аркейн*
+[2025-01-18 17:49:49] eara: <@902429011345559593> skipped [What Could Have Been feat. Ray Chen (from the series Arcane League of Legends)](<https://open.spotify.com/track/4Oih3RDrSFg3afaOphBVuy>) [03:33].
+[2025-01-18 17:51:12] eara: <@902429011345559593> skipped [Guns for Hire (From the series Arcane League of Legends)](<https://open.spotify.com/track/0IMJjZtStHUsUz26Ymlcj2>) [03:46].
+[2025-01-18 17:54:49] eara: <@902429011345559593> skipped [Goodbye (from the series Arcane League of Legends)](<https://open.spotify.com/track/7pwF2SFF9LUeqD0f5wWrSR>) [03:50].
+[2025-01-18 17:54:53] eara: <@902429011345559593> skipped [Legends Never Die](<https://open.spotify.com/track/1FpVJ7HpZInE2GvhVE2TwT>) [03:55].
+[2025-01-18 18:02:06] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider joining the eara community [here](<https://discord.gg/xKgKMAP>).
+[2025-01-18 18:04:00] eara: Queued 45 tracks from *Frieren: Beyond Journey's End 葬送のフリーレン*
+[2025-01-18 20:02:04] eara:
+    Failed to play [Song for the Beyond](<https://open.spotify.com/track/1hLVa6m0C7y7FqXcbpBNf7>), do not attempt to retry it.
+    -# `https://open.spotify.com/track/1hLVa6m0C7y7FqXcbpBNf7`
+    -# `Something broke when playing the track.`
+    -# `Failed to get media URL: 2000: An error occurred while decoding track token.`
+[2025-01-18 20:02:04] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2025-01-19 00:37:34] eara: I was left all alone, disconnecting <t:1737247354:R>
+[2025-02-07 18:10:11] eara: Queued 34 tracks from *Katana Zero (Original Soundtrack)*
+[2025-02-07 18:11:19] eara: <@766279331121987620> skipped [Katana Zero (Ost-Version)](<https://open.spotify.com/track/5x6yDsLXVjZK3yqQGtmNH4>) [05:47].
+[2025-02-07 18:15:42] eara: Queued [【Clash Royale】Ost Battle music Rock arrangement (Battle&Sudden death).mp3](<https://soundcloud.com/user-339652878/clash-royale-ost-battle-music>) [05:08]
+[2025-02-07 18:16:40] eara: Skipped to the next track.
+[2025-02-07 18:17:20] eara: Skipped to [Snow](<https://open.spotify.com/track/5qNrC3mNXzUJRfzwp8Ov6p>) [02:20].
+[2025-02-07 18:19:44] eara: Skipped to [Worst Neighbors Ever](<https://open.spotify.com/track/695jkklx8bjXIuLWzYIFUQ>) [01:13].
+[2025-02-07 18:24:52] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider voting for it [here](<https://top.gg/bot/472714545723342848/vote>).
+[2025-02-07 18:26:42] eara: Queued [Night Fight Arena-Clash Royale OST Soundtrack Theme](<https://soundcloud.com/user-940330518/night-fight-arena-clash-royale>) [05:16]
+[2025-02-07 18:32:00] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2025-02-07 18:36:11] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://soundcloud.com/search?q=Whisperjas%20zombotany%20modern%20day`
+[2025-02-07 18:36:29] eara: Queued [Modern Day - Zombotany (Whisperjas)](<https://soundcloud.com/briley-tritton/modern-day-zombotany>) [03:17]
+[2025-02-07 18:39:47] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider joining the eara community [here](<https://discord.gg/xKgKMAP>).
+[2025-02-07 19:01:08] eara: Queued 1 tracks from *Buckshot Roulette V2*
+[2025-02-07 19:02:07] eara: Queued 5 tracks from *BUCKSHOT ROULETTE VOL. II*
+[2025-02-07 19:02:41] eara: Skipped to [Koni](<https://open.spotify.com/track/36svC9zmyx56ot9DHwmkVR>) [04:54].
+[2025-02-07 19:03:03] eara: Skipped to [Desolate](<https://open.spotify.com/track/3ESJIQsS6L2OW2uDRm5E3r>) [03:44].
+[2025-02-07 19:04:11] eara: Queued 35 tracks from *Buckshot Roulette*
+[2025-02-07 19:04:24] eara: Skipped to [Surrounded](<https://open.spotify.com/track/3yAUlkZaGF0EguVzPPAHec>) [03:31].
+[2025-02-07 19:17:34] eara: Queued 9 tracks from *Noita, Vol. 1 (Original Game Soundtrack)*
+[2025-02-07 19:18:35] eara: Skipped to [Blood Run](<https://open.spotify.com/track/2dRCXSfrI11cPLGs8oxIHY>) [05:31].
+[2025-02-07 19:18:46] eara: Skipped to [Club_Venus](<https://open.spotify.com/track/1D2PjDpJAIT4BvopcrOBtE>) [01:55].
+[2025-02-07 19:19:02] eara: Skipped to [Evil Laugh](<https://open.spotify.com/track/21D3pBtZ32tbxLHcRADP1M>) [06:20].
+[2025-02-07 19:19:30] eara: The queue has been cleared!
+[2025-02-07 19:19:44] eara: Queued 9 tracks from *Noita, Vol. 1 (Original Game Soundtrack)*
+[2025-02-07 19:20:22] eara: The queue has been cleared!
+[2025-02-07 19:20:53] eara: (пусто / системное / только медиа)
+[2025-02-07 19:21:12] eara: Queued 9 tracks from *Noita, Vol. 1 (Original Game Soundtrack)*
+[2025-02-07 19:21:40] eara: Skipped to [Enter the Caves](<https://open.spotify.com/track/2ONwAhBEMbLTWmft9W6s3Q>) [00:26].
+[2025-02-07 19:45:06] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2025-02-07 19:53:27] eara: Okay, I left your voice channel.
+[2025-02-11 16:42:15] eara: Queued 750 tracks from *lofi beats*
+[2025-03-08 12:15:36] vasikir: https://www.youtube.com/watch?v=elaSoKe1gFw&t=43s
+[2025-04-10 15:39:42] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://www.youtube.com/watch?v=QvSN30awLK8&t=826s&ab_channel=CattheDriver-BackgroundMusic`
+[2025-04-10 15:41:37] eara: В очередь добавлен [🎧 "The Last Level" // 1 HOUR MIX #12 // ROYALTY FREE! // Synthwave, New Retro, Outrun!](<https://soundcloud.com/dgtv-daemon-gaming-tv/synthwave-new-retro-wave-radio-hour-mix-12>) by *DGtv - Daemon Gaming TV* [54:25]
+[2025-04-10 16:36:04] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2025-04-10 16:38:10] eara: В очередь добавлен [🎧 "The Last Level" // 1 HOUR MIX #12 // ROYALTY FREE! // Synthwave, New Retro, Outrun!](<https://soundcloud.com/dgtv-daemon-gaming-tv/synthwave-new-retro-wave-radio-hour-mix-12>) by *DGtv - Daemon Gaming TV* [54:25]
+[2025-04-10 16:49:06] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://www.youtube.com/watch?v=elaSoKe1gFw`
+[2025-04-10 16:49:20] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://www.youtube.com/watch?v=elaSoKe1gFw&t=43s`
+[2025-04-10 16:49:36] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://www.youtube.com/watch?v=elaSoKe1gFw&start=43`
+[2025-04-10 16:50:09] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://youtu.be/elaSoKe1gFw?si=e2jHg1S6efOkHjgw`
+[2025-04-10 16:51:32] vasikir: https://youtu.be/elaSoKe1gFw?si=e2jHg1S6efOkHjgw чёт не хочет ссылку эту
+[2025-04-10 17:10:45] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://youtu.be/elaSoKe1gFw?si=e2jHg1S6efOkHjgw`
+[2025-04-10 17:11:03] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://youtu.be/elaSoKe1gFw?si=e2jHg1S6efOkHjgw`
+[2025-04-10 17:20:59] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://soundcloud.com/search?q=1h%20music`
+[2025-04-10 17:26:59] eara: В очередь добавлен [🎧 "The Last Level" // 1 HOUR MIX #12 // ROYALTY FREE! // Synthwave, New Retro, Outrun!](<https://soundcloud.com/dgtv-daemon-gaming-tv/synthwave-new-retro-wave-radio-hour-mix-12>) by *DGtv - Daemon Gaming TV* [54:25]
+[2025-04-10 17:27:23] eara: В очередь добавлен [🎧 "The Last Level" // 1 HOUR MIX #12 // ROYALTY FREE! // Synthwave, New Retro, Outrun!](<https://soundcloud.com/dgtv-daemon-gaming-tv/synthwave-new-retro-wave-radio-hour-mix-12>) by *DGtv - Daemon Gaming TV* [54:25]
+[2025-04-10 17:27:36] eara: Пропускаю до [🎧 "The Last Level" // 1 HOUR MIX #12 // ROYALTY FREE! // Synthwave, New Retro, Outrun!](<https://soundcloud.com/dgtv-daemon-gaming-tv/synthwave-new-retro-wave-radio-hour-mix-12>) by *DGtv - Daemon Gaming TV* [54:25]
+[2025-04-10 17:27:37] eara: (пусто / системное / только медиа)
+[2025-04-10 18:20:39] eara: I was manually disconnected from the voice channel.
+[2025-04-10 19:24:09] eara: В очередь добавлен [Heartbeat - Extended mix](<https://open.spotify.com/track/2H5wRJv2e6j8Q0SAHfI8Vm>) by *Nathalie* [05:05]
+[2025-04-10 19:26:10] eara: В очередь добавлен [BACK ON THE ROCKS](<https://open.spotify.com/track/71vDXik9RZPIueEK69F3p6>) by *MEGA NRG MAN* [04:48]
+[2025-04-10 19:34:17] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider joining the eara community [here](<https://discord.gg/xKgKMAP>).
+[2025-04-10 19:35:10] eara: В очередь добавлен [Full Metal Cars](<https://open.spotify.com/track/2L61tDtGk6lwccvRLOOP0m>) by *Daniel* [05:19]
+[2025-04-10 19:41:26] eara: В очередь добавлен [SPEEDY SPEED BOY](<https://open.spotify.com/track/4UwmHaExaKIqodksotaoo3>) by *Marko Polo* [05:56]
+[2025-04-10 19:47:27] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2025-04-10 19:47:48] eara: Окей, ливнула с голосового канала
+[2025-04-11 10:53:43] eara: В очередь добавлен [🎧 "The Last Level" // 1 HOUR MIX #12 // ROYALTY FREE! // Synthwave, New Retro, Outrun!](<https://soundcloud.com/dgtv-daemon-gaming-tv/synthwave-new-retro-wave-radio-hour-mix-12>) by *DGtv - Daemon Gaming TV* [54:25]
+[2025-04-11 10:53:44] eara: (пусто / системное / только медиа)
+[2025-04-11 11:12:54] eara: I was left all alone, disconnecting <t:1744370274:R>
+[2025-04-11 18:35:24] eara: (пусто / системное / только медиа)
+[2025-04-11 19:29:51] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider joining the eara community [here](<https://discord.gg/xKgKMAP>).
+[2025-04-11 20:11:16] eara: I was left all alone, disconnecting <t:1744402576:R>
+[2025-04-12 06:32:51] eara:
+    I didn't recognize that link, please use a different one.
+    -# `https://www.youtube.com/watch?v=7MPDEOMDQ0Q`
+[2025-04-12 06:33:17] eara: Теперь этот трек повторится *100*×
+[2025-04-12 06:38:37] eara: Окей, ливнула с голосового канала
+[2025-04-14 18:40:05] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ БИ 2 - Большие Города [`04:52`]
+    2. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+    3. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+    4. Лесник [`03:12`]
+[2025-04-15 09:08:00] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Лесник [`03:12`]
+    2. Кукла колдуна [`03:24`]
+    3. ▶️ Прыгну со скалы [`03:13`]
+[2025-04-15 09:26:47] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-15 11:03:05] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Mick Wingert - “Spin The Wheel” (from Arcane Season 2) [Official Music Video] [`02:41`]
+    2. ▶️ Stromae, Pomme - “Ma Meilleure Ennemie” (from Arcane Season 2) [Official Visualizer] [`02:28`]
+    3. King Princess - “Fantastic” (from Arcane Season 2) [Official Music Video] [`03:09`]
+[2025-04-15 11:12:54] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. King Princess - “Fantastic” (from Arcane Season 2) [Official Music Video] [`03:09`]
+    2. ▶️ Stromae, Pomme - “Ma Meilleure Ennemie” (from Arcane Season 2) [Official Visualizer] [`02:28`]
+[2025-04-18 09:42:46] Deleted User: 🎶 Плейлист пуст.
+[2025-04-18 10:02:29] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ AC/DC - Thunderstruck (Official Video) [`04:53`]
+[2025-04-18 10:08:36] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-18 10:08:39] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ Dire Straits - Sultans Of Swing (Official Music Video) [`04:26`]
+[2025-04-18 10:09:32] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ Dire Straits - Sultans Of Swing (Official Music Video) [`04:26`]
+    2. Dire Straits - Lady Writer (Official Music Video) [`03:32`]
+    3. Dire Straits - Walk Of Life (Official Music Video) [`03:57`]
+[2025-04-18 10:22:22] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-19 05:37:15] eara: В очередь добавлен [Boyz-N-The-Hood](<https://open.spotify.com/track/5RGXoZt1qxmAErdhbyKJKq>) by *Eazy-E* [05:39]
+[2025-04-19 05:37:30] eara: Теперь этот трек повторится *100*×
+[2025-04-19 06:20:31] eara: Пропускаю [Boyz-N-The-Hood](<https://open.spotify.com/track/5RGXoZt1qxmAErdhbyKJKq>) by *Eazy-E* [05:39]
+[2025-04-19 06:20:41] eara: Теперь этот трек повторится *10*×
+[2025-04-19 06:27:16] eara: <@658658477563969557> skipped [Hit Em Up](<https://open.spotify.com/track/2tF2gNW1JDXYW8IYUkpaYX>) by *2Pac, Outlawz* [05:15].
+[2025-04-19 06:27:17] eara: (пусто / системное / только медиа)
+[2025-04-19 06:27:24] eara: Окей, ливнула с голосового канала
+[2025-04-24 16:52:01] eara: В очередь добавлен [🎧 "The Last Level" // 1 HOUR MIX #12 // ROYALTY FREE! // Synthwave, New Retro, Outrun!](<https://soundcloud.com/dgtv-daemon-gaming-tv/synthwave-new-retro-wave-radio-hour-mix-12>) by *DGtv - Daemon Gaming TV* [54:25]
+[2025-04-24 17:46:27] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider voting for it [here](<https://eara.io/vote?utm_source=eara_bot>).
+[2025-04-24 18:13:43] eara: Окей, ливнула с голосового канала
+[2025-05-10 22:00:04] eara: В очередь добавлен [От винта!](<https://open.spotify.com/track/3F3ooYotVcv6yYSw0U7Dzi>) by *Смешарики* [03:21]
+[2025-05-10 22:02:33] eara: В очередь добавлен [Тема Цветка](<https://open.spotify.com/track/0m2UMqYCzMm6lQmh8ZBTRd>) by *Смешарики* [02:32]
+[2025-05-10 22:02:35] eara: <@602844890895876097> skipped [От винта!](<https://open.spotify.com/track/3F3ooYotVcv6yYSw0U7Dzi>) by *Смешарики* [03:21].
+[2025-05-10 22:04:01] eara: В очередь добавлен [Город Омск](<https://open.spotify.com/track/4qS7gPxslokhs857Rihs94>) by *Смешарики* [02:59]
+[2025-05-10 22:04:03] eara: <@602844890895876097> skipped [Тема Цветка](<https://open.spotify.com/track/0m2UMqYCzMm6lQmh8ZBTRd>) by *Смешарики* [02:32].
+[2025-05-10 22:07:03] eara:
+    Queue ended.
+    -# Enjoying Eara? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2025-05-10 23:54:02] eara: Меня оставили в одиночестве, ливаю <t:1746921542:R>
+[2025-07-05 17:34:10] eara: В очередь добавлен [The Only Thing They Fear is You (From "Doom: Eternal")](<https://open.spotify.com/track/5sxyNRAlsVwxOOQrXgs5kF>) by *FamilyJules* [04:13]
+[2025-07-05 17:38:24] eara:
+    Queue ended.
+    -# Enjoying <@472714545723342848>? Consider voting for it [here](<https://eara.io/vote?utm_source=eara_bot>).
+[2025-07-05 20:51:59] eara: Меня оставили в одиночестве, ливаю <t:1751749019:R>
+[2025-08-21 06:37:56] eara: (пусто / системное / только медиа)
+[2025-08-21 06:41:42] eara: В очередь добавлен [Memory Reboot](<https://open.spotify.com/track/1A7qPfbcyRVEdcZiwTFhZI>) — *VØJ, Narvent* [03:29]
+[2025-08-21 06:44:25] eara: В очередь добавлен [snowfall](<https://open.spotify.com/track/4xF4ZBGPZKxECeDFrqSAG4>) — *Øneheart, reidenshi* [02:04]
+[2025-08-21 06:44:28] eara: <@1332687441026613269> skipped to the next song.
+[2025-08-21 06:46:21] eara: В очередь добавлен [leaving](<https://open.spotify.com/track/6EJTRw7SpXbhNXDbSe7C1V>) — *Øneheart* [01:50]
+[2025-08-21 06:46:25] eara: <@1332687441026613269> skipped to the next song.
+[2025-08-21 06:47:30] eara: В очередь добавлен [safe again](<https://open.spotify.com/track/612zd3tyOwz52c7c67orZx>) — *lmnl* [02:22]
+[2025-08-21 06:50:40] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider joining our [Discord Community](<https://eara.io/support?utm_source=eara_bot>).
+[2025-08-21 06:53:35] eara: (пусто / системное / только медиа)
+[2025-08-21 07:05:36] eara: (пусто / системное / только медиа)
+[2025-08-21 07:42:44] eara: (пусто / системное / только медиа)
+[2025-08-21 07:43:20] eara: В очередь добавлен [safe again](<https://open.spotify.com/track/612zd3tyOwz52c7c67orZx>) — *lmnl* [02:22]
+[2025-08-21 07:43:55] eara: (пусто / системное / только медиа)
+[2025-08-21 08:09:25] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider joining our [Discord Community](<https://eara.io/support?utm_source=eara_bot>).
+[2025-08-21 09:04:50] eara:
+    I was left all alone in the voice channel.
+    -# Disconnecting **<t:1755767389:R>**
+[2025-08-28 18:44:00] eara: В очередь добавлено 41 трек. из *Drive Soundtrack*
+[2025-09-13 17:24:20] eara: (пусто / системное / только медиа)
+[2025-09-13 17:26:31] eara: (пусто / системное / только медиа)
+[2025-10-10 16:45:58] eara: В очередь добавлено 55 трек. из *[Активная музыка](<https://open.spotify.com/playlist/3iqKcBQa0e5CANiA0snCaC>)*
+[2025-10-10 17:18:16] eara: (пусто / системное / только медиа)
+[2025-11-28 15:38:21] Гyд: /play https://open.spotify.com/playlist/3iqKcBQa0e5CANiA0snCaC
+[2026-02-21 14:36:23] eara: В очередь добавлен [木ノ葉の午後](<https://open.spotify.com/track/1jFCwPNOLl9Ry6jCnVtyEw>) — *MUSASHI PROJECT* [01:42]
+[2026-02-21 14:38:06] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2026-02-21 14:51:16] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider voting for it [here](<https://eara.io/vote?utm_source=eara_bot>).
+[2026-03-20 15:49:22] eara: (пусто / системное / только медиа)
+[2026-03-20 15:50:37] eara: В очередь добавлено 9 трек. из *[Этажи](<https://open.spotify.com/album/1FHREwXgTQvqiG8q5KlRzc>)*
+[2026-03-20 15:52:03] eara: (пусто / системное / только медиа)
+[2026-03-20 15:52:44] eara: (пусто / системное / только медиа)
+[2026-03-20 16:04:12] eara: (пусто / системное / только медиа)
+[2026-03-20 16:11:30] eara:
+    The bot was disconnected the voice channel.
+    -# If this was a mistake please run the `/join` command to reconnect the bot.
+    -# `1282677851820134546` **4022:** `Disconnected: Call terminated.`
+[2026-03-20 16:12:00] eara: (пусто / системное / только медиа)
+[2026-03-20 16:12:05] eara: (пусто / системное / только медиа)
+[2026-03-20 16:12:34] eara: (пусто / системное / только медиа)
+[2026-03-20 16:20:11] eara: (пусто / системное / только медиа)
+[2026-03-20 16:20:18] eara: В очередь добавлено 9 трек. из *[Этажи](<https://open.spotify.com/album/1FHREwXgTQvqiG8q5KlRzc>)*
+[2026-03-20 16:35:51] eara: <@770323849195159602> has stopped the player.
+[2026-03-20 16:35:57] eara: Queued [Daddy Cop](<https://open.spotify.com/track/2hPCnHhSyLfmUVbwlLASm8>) — *BAM!* [02:49]
+[2026-03-20 16:36:01] eara: <@770323849195159602> has stopped the player.
+[2026-03-20 16:36:11] eara: Queued [Daddy Cop (From the TV Show "The Rookie")](<https://open.spotify.com/track/291IkUGlq5miJ0R1rEGSf5>) — *Zander Hawley* [02:17]
+[2026-03-20 16:38:29] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2026-03-20 17:00:15] eara: (пусто / системное / только медиа)
+[2026-03-31 09:17:21] eara: В очередь добавлен [Cagayake! Girls (From "K-On!")](<https://open.spotify.com/track/0SeOsmdYkzWqnlF5ttO0Jm>) — *Sakurakou K-ON Bu* [04:10]
+[2026-03-31 09:24:41] eara: В очередь добавлен [Вояж](<https://open.spotify.com/track/49eQ33WRiqOcSpFyPKvh2b>) — *Leningrad* [03:39]
+[2026-03-31 11:53:41] eara: (пусто / системное / только медиа)
+[2026-03-31 11:54:00] eara: (пусто / системное / только медиа)
+[2026-03-31 11:54:06] eara: В очередь добавлен [Affection Addiction](<https://open.spotify.com/track/68RUQHVnQZa8dvw1K8Cxk3>) — *VocaloKAT, Aku P* [03:39]
+[2026-03-31 11:57:50] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider voting for it [here](<https://eara.io/vote?utm_source=eara_bot>).
+[2026-03-31 12:00:12] eara: В очередь добавлен [мальчик](<https://open.spotify.com/track/5jib643FzfmJkxlTyzc67N>) — *кис-кис* [03:02]
+[2026-03-31 12:03:16] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2026-04-02 15:15:08] eara: В очередь добавлен [BUTCHER VANITY](<https://open.spotify.com/track/0hOa9EGoHRqIt2TG7vPkor>) — *FLAVOR FOLEY* [03:07]
+[2026-04-02 15:18:25] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider voting for it [here](<https://eara.io/vote?utm_source=eara_bot>).
+[2026-04-02 16:06:10] eara:
+    I was left all alone in the voice channel.
+    -# Disconnecting **<t:1775146270:R>**
+[2026-04-02 16:07:37] eara: The bot was manually disconnected from the voice channel.
+[2026-04-02 17:44:47] eara: В очередь добавлено 1 трек. из *[Idol](<https://open.spotify.com/album/2t5eAUqMwN0Kb2JGTxW2w0>)*
+[2026-04-02 17:44:48] eara: (пусто / системное / только медиа)
+[2026-04-02 17:46:22] Гyд: /play https://open.spotify.com/album/5tCOVhWcWYDyWnUn46pUHn
+[2026-04-02 17:46:41] Гyд: /play https://open.spotify.com/track/13eMjhb4kNTt1sMjZJCCmN
+[2026-04-02 17:49:18] eara: (пусто / системное / только медиа)
+[2026-04-02 17:49:43] eara: (пусто / системное / только медиа)
+[2026-04-02 17:49:54] Гyд: ну так думай
+[2026-04-02 17:50:03] Гyд: так сложно что ли
+[2026-04-02 17:50:18] eara: (пусто / системное / только медиа)
+[2026-04-02 17:50:32] eara: В очередь добавлен [Idol Yoasobi Instrumental アイドル - Oshi no Ko](<https://open.spotify.com/track/13eMjhb4kNTt1sMjZJCCmN>) — *Bluee* [03:30]
+[2026-04-02 17:50:43] eara: Проигрьіватель застрял. Пропускаю на следующий трек...
+[2026-04-02 17:50:48] eara: <@602844890895876097> has stopped the player.
+[2026-04-02 17:50:50] eara: В очередь добавлен [Idol Yoasobi Instrumental アイドル - Oshi no Ko](<https://open.spotify.com/track/13eMjhb4kNTt1sMjZJCCmN>) — *Bluee* [03:30]
+[2026-04-02 17:50:54] Гyд: ну тупая
+[2026-04-02 17:51:01] eara: Проигрьіватель застрял. Пропускаю на следующий трек...
+[2026-04-02 17:51:13] eara: <@902429011345559593>... there is nothing to skip to.
+[2026-04-02 17:51:17] eara: В очередь добавлен [Idol Yoasobi Instrumental アイドル - Oshi no Ko](<https://open.spotify.com/track/13eMjhb4kNTt1sMjZJCCmN>) — *Bluee* [03:30]
+[2026-04-02 17:51:39] Гyд: напиздели
+[2026-04-02 17:52:03] NE_nektor: и не говори
+[2026-04-02 17:52:04] eara: <@902429011345559593> has stopped the player.
+[2026-04-02 17:52:07] eara: В очередь добавлен [Idol - Instrumental](<https://open.spotify.com/track/4rS3t99stdlpiJyNhjAeNp>) — *Yash Garg* [03:34]
+[2026-04-02 17:54:09] eara: <@902429011345559593> has stopped the player.
+[2026-04-02 17:55:29] eara: В очередь добавлен [Mine Diamonds](<https://open.spotify.com/track/65ezkm2CfwVsYVhaymLrUB>) — *Mcap Steve* [03:51]
+[2026-04-02 17:56:45] eara: В очередь добавлен [POP IN 2](<https://open.spotify.com/track/5lrWzVarOIEauzOloHRCDj>) — *B小町, ルビー(CV:伊駒ゆりえ), 有馬かな(CV:潘めぐみ), MEMちょ(CV:大久保瑠美)* [04:27]
+[2026-04-02 18:01:01] eara: The bot was manually disconnected from the voice channel.
+[2026-04-04 17:56:28] eara: (пусто / системное / только медиа)
+[2026-04-04 17:57:01] eara: The bot was manually disconnected from the voice channel.
+[2026-04-04 17:57:07] eara: (пусто / системное / только медиа)
+[2026-04-04 17:57:17] eara: The bot was manually disconnected from the voice channel.
+[2026-04-04 17:57:28] eara: (пусто / системное / только медиа)
+[2026-04-08 16:06:20] eara: (пусто / системное / только медиа)
+[2026-04-08 16:06:26] eara: (пусто / системное / только медиа)
+[2026-04-08 16:07:08] eara: В очередь добавлено 9 трек. из *[Этажи](<https://open.spotify.com/album/1FHREwXgTQvqiG8q5KlRzc>)*
+[2026-04-08 16:07:11] eara: <@1332687441026613269> skipped to the next song
+[2026-04-08 16:08:19] eara: <@1332687441026613269> has stopped the player.
+[2026-04-08 16:09:46] eara: В очередь добавлено 13 трек. из *[VACATIONS - Vibes &  Days](<https://open.spotify.com/playlist/0IbyrPjEXTcuWsh0qjp1Vg>)*
+[2026-04-08 16:11:51] eara:
+    The bot was disconnected the voice channel.
+    -# If this was a mistake please run the `/join` command to reconnect the bot.
+    -# `1282677851820134546` **4022:** `Disconnected: Call terminated.`
+[2026-04-08 16:12:21] eara: (пусто / системное / только медиа)
+[2026-04-08 16:29:58] eara: (пусто / системное / только медиа)
+[2026-04-08 16:30:03] eara: (пусто / системное / только медиа)
+[2026-04-08 16:30:05] eara: (пусто / системное / только медиа)
+[2026-04-08 16:30:08] eara: (пусто / системное / только медиа)
+[2026-04-08 16:30:19] eara: В очередь добавлено 13 трек. из *[VACATIONS - Vibes &  Days](<https://open.spotify.com/playlist/0IbyrPjEXTcuWsh0qjp1Vg>)*
+[2026-04-08 17:15:07] eara:
+    I was left all alone in the voice channel.
+    -# Disconnecting **<t:1775668807:R>**
+[2026-04-08 17:19:29] eara: The bot was manually disconnected from the voice channel.
+[2026-04-08 18:11:54] eara: (пусто / системное / только медиа)
+[2026-04-08 18:12:05] eara: В очередь добавлено 13 трек. из *[VACATIONS - Vibes &  Days](<https://open.spotify.com/playlist/0IbyrPjEXTcuWsh0qjp1Vg>)*
+[2026-04-08 18:12:09] eara: <@1332687441026613269> skipped to the next song
+[2026-04-08 18:12:11] eara: <@1332687441026613269> skipped to the next song
+[2026-04-08 18:56:35] eara: <@1332687441026613269> skipped to the next song
+[2026-04-08 18:56:43] eara: <@1332687441026613269> skipped to the next song
+[2026-04-08 18:59:24] eara: <@1332687441026613269> has stopped the player.
+[2026-04-08 18:59:33] eara: (пусто / системное / только медиа)
+[2026-04-09 16:02:43] eara: (пусто / системное / только медиа)
+[2026-04-09 16:03:51] eara: В очередь добавлено 17 трек. из *[вайбовый плейлист](<https://open.spotify.com/playlist/1eahJhGoDYuKYyI10lwJeW>)*
+[2026-04-09 17:10:34] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2026-04-09 17:10:54] eara: (пусто / системное / только медиа)
+[2026-04-09 17:11:06] eara: В очередь добавлено 17 трек. из *[вайбовый плейлист](<https://open.spotify.com/playlist/1eahJhGoDYuKYyI10lwJeW>)*
+[2026-04-09 19:09:27] eara:
+    I was left all alone in the voice channel.
+    -# Disconnecting **<t:1775762067:R>**
+[2026-04-09 19:09:29] eara: <@1332687441026613269> has stopped the player.
+[2026-04-10 12:04:45] eara: (пусто / системное / только медиа)
+[2026-04-10 12:04:54] eara: В очередь добавлено 17 трек. из *[вайбовый плейлист](<https://open.spotify.com/playlist/1eahJhGoDYuKYyI10lwJeW>)*
+[2026-04-10 12:39:10] eara: <@770323849195159602> has stopped the player.
+[2026-04-10 12:43:13] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider joining our [Discord Community](<https://eara.io/support?utm_source=eara_bot>).
+[2026-04-10 14:20:53] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider joining our [Discord Community](<https://eara.io/support?utm_source=eara_bot>).
+[2026-04-10 21:17:45] eara: The bot was manually disconnected from the voice channel.
+[2026-04-11 08:19:41] eara: (пусто / системное / только медиа)
+[2026-04-11 08:19:48] eara: В очередь добавлено 17 трек. из *[вайбовый плейлист](<https://open.spotify.com/playlist/1eahJhGoDYuKYyI10lwJeW>)*
+[2026-04-11 08:27:35] eara: <@1332687441026613269> skipped to the previous song
+[2026-04-11 08:32:19] eara: <@1332687441026613269> skipped to the next song
+[2026-04-11 08:32:24] eara: <@1332687441026613269> skipped to the next song
+[2026-04-11 09:18:03] eara: <@1332687441026613269> has stopped the player.
+[2026-04-11 09:20:55] eara:
+    I was left all alone in the voice channel.
+    -# Disconnecting **<t:1775899555:R>**
+[2026-04-11 18:15:38] eara: (пусто / системное / только медиа)
+[2026-04-11 18:15:45] eara: В очередь добавлено 9 трек. из *[Этажи](<https://open.spotify.com/album/1FHREwXgTQvqiG8q5KlRzc>)*
+[2026-04-11 18:15:54] eara: <@1332687441026613269> has stopped the player.
+[2026-04-11 18:16:16] eara: (пусто / системное / только медиа)
+[2026-05-09 14:40:56] eara: В очередь добавлен [Go Away](<https://open.spotify.com/track/1O9D7P7Z1wMJXW19zTXrXi>) — *Weezer* [03:13]
+[2026-05-16 13:02:22] eara: В очередь добавлен [Тинкер](<https://open.spotify.com/track/6auZgIDzpIQ5oFUYpsOjGm>) — *KSB muzic* [02:13]
+[2026-05-16 13:04:36] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider joining our [Discord Community](<https://eara.io/support?utm_source=eara_bot>).
+[2026-05-16 13:13:18] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider reviewing it [here](<https://bots.ondiscord.xyz/bots/472714545723342848/review>).
+[2026-05-16 13:17:38] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider joining our [Discord Community](<https://eara.io/support?utm_source=eara_bot>).
+[2026-05-24 15:25:19] eara: (пусто / системное / только медиа)
+[2026-05-24 15:25:24] eara: В очередь добавлено 17 трек. из *[вайбовый плейлист](<https://open.spotify.com/playlist/1eahJhGoDYuKYyI10lwJeW>)*
+[2026-05-24 16:32:43] eara: (пусто / системное / только медиа)
+[2026-05-24 16:42:51] eara: В очередь добавлено 23 трек. из *[Атмосферный плейлист](<https://open.spotify.com/playlist/3AbfkKJWKh7XCNVp8tFAxi>)*
+[2026-05-24 16:42:57] eara: <@1332687441026613269> has stopped the player.
+[2026-05-24 16:43:02] eara: В очередь добавлено 23 трек. из *[Атмосферный плейлист](<https://open.spotify.com/playlist/3AbfkKJWKh7XCNVp8tFAxi>)*
+[2026-05-24 17:59:03] eara: <@1332687441026613269> skipped to the next song
+[2026-05-24 18:07:13] eara:
+    The queue has ended.
+    -# Enjoying <@472714545723342848>? Consider joining our [Discord Community](<https://eara.io/support?utm_source=eara_bot>).
+[2026-05-24 19:41:25] eara: The bot was manually disconnected from the voice channel.
+[2026-05-25 20:02:52] eara: В очередь добавлен [Telephones](<https://open.spotify.com/track/0JIMT9gzLIIz0esKLyjbKf>) — *Vacations* [03:32]
+[2026-05-25 20:03:07] eara: (пусто / системное / только медиа)
+[2026-06-06 11:17:12] eara: (пусто / системное / только медиа)
+[2026-06-06 11:17:31] eara: (пусто / системное / только медиа)

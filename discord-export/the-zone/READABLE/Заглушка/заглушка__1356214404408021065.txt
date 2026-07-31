@@ -1,0 +1,13 @@
+# Канал: заглушка__1356214404408021065
+# Источник: Заглушка/заглушка__1356214404408021065.jsonl
+# Сообщений: 4
+
+[2025-03-31 10:31:51] Automod: (пусто / системное / только медиа)
+[2025-03-31 10:31:51] Community Updates:
+    This channel has been set up to receive official Discord announcements for admins and moderators of Community servers. We'll let you know about important updates, such as new moderation features or changes to your server's eligibility for Server Discovery, here.
+    
+    You can change which channel these messages are sent to at any time inside Server Settings. We recommend choosing your staff channel, as some information may be sensitive to your server.
+    
+    Thanks for choosing Discord as the place to build your community!
+[2026-07-23 17:46:36] Crackenfog: 2026-07-23T18:46:36.811000+00:00
+[2026-07-23 18:05:23] Crackenfog: (пусто / системное / только медиа)

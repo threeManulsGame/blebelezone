@@ -32,6 +32,7 @@ npm run verify:all
 | `apps/zone-romance/public/assets/` | Фоны и портреты |
 | `apps/zone-romance/public/audio/` | BGM (CC0, см. `license.json`) |
 | `apps/zone-romance/docs/` | Story bible, досье персонажей |
+| `discord-export/` | Экспорт сообщений Discord The Zone (по каналам) |
 | `.github/workflows/` | CI |
 
 Подробнее — в [apps/zone-romance/README.md](apps/zone-romance/README.md).

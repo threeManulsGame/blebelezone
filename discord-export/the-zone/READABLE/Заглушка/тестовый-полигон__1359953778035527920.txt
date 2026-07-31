@@ -1,0 +1,1338 @@
+# Канал: тестовый-полигон__1359953778035527920
+# Источник: Заглушка/тестовый-полигон__1359953778035527920.jsonl
+# Сообщений: 686
+
+[2025-04-10 18:14:19] Noxikly: Я выкопал всю зону целиком
+[2025-04-10 18:15:58] Noxikly: Я выкопал всю зону дубль 2
+[2025-04-11 17:21:24] Noxikly: Дублб "как же я заебался"
+[2025-04-11 17:21:40] Noxikly: сука не работает
+[2025-04-11 17:22:10] Noxikly: 12345
+[2025-04-11 17:22:11] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-11 17:22:35] Noxikly: УРААА РАБОТАЕТ
+[2025-04-11 17:22:35] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-11 17:22:40] Noxikly: ЗАВАЛИСЬ НАХУЙ
+[2025-04-11 17:22:41] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-11 17:44:33] Гyд: строил мафию
+[2025-04-12 06:22:17] Noxikly: 12345
+[2025-04-12 06:22:18] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:23:56] Noxikly: 123
+[2025-04-12 06:23:57] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:32:15] Noxikly: 444
+[2025-04-12 06:32:16] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:33:48] Noxikly: 111
+[2025-04-12 06:33:48] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:34:02] Noxikly: 222
+[2025-04-12 06:34:02] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:34:51] Noxikly: 12345
+[2025-04-12 06:34:52] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:35:02] Noxikly: 111
+[2025-04-12 06:35:03] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:36:54] Noxikly: 111
+[2025-04-12 06:36:54] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:38:35] Noxikly: я смачно копал уголь
+[2025-04-12 06:38:36] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:44:04] Noxikly: 111
+[2025-04-12 06:44:05] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:44:15] Crackenfog: деградировал
+[2025-04-12 06:44:21] Crackenfog: (
+[2025-04-12 06:48:15] Noxikly: 12345
+[2025-04-12 06:48:15] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:51:31] Гyд: Это пока все команды?
+[2025-04-12 06:52:13] Noxikly: Я могу прикрутить парочку
+[2025-04-12 06:52:17] Noxikly: правда незнаю каких
+[2025-04-12 06:52:33] Crackenfog: пинг всех состоящих в войсе можно?
+[2025-04-12 06:52:51] Noxikly: Если с кодом поможете то да, можно
+[2025-04-12 06:53:05] Crackenfog: джжпити в помощь нам
+[2025-04-12 06:53:35] Noxikly: Я у нее спрашивал, не знает
+[2025-04-12 06:53:45] Crackenfog: в на чем пишешь?
+[2025-04-12 06:53:51] Crackenfog: вернее какой язык
+[2025-04-12 06:53:55] Noxikly: С++
+[2025-04-12 06:53:56] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 06:54:09] Гyд: Может добавить рабочее время
+[2025-04-12 06:54:26] Гyд: Как начал писать что начал, как закончил что закончил
+[2025-04-12 06:55:00] Noxikly: Типо статус в рабочем дневнике?
+[2025-04-12 06:55:09] Гyд: Да
+[2025-04-12 06:55:42] Noxikly: Это неплохо, но у меня чет тупик произошел всемирного масштаба
+[2025-04-12 06:55:47] Crackenfog: Ноксикли, ты заюзал библиотеку для плюсов "Diacord++ (dpp)"?
+[2025-04-12 06:56:06] Noxikly: Бот не может записать сообщение игрока, вот хоть что с ним делай ему плевать, он выводит пустую строку
+[2025-04-12 06:56:12] Noxikly: Да
+[2025-04-12 06:56:16] Crackenfog: агв
+[2025-04-12 07:04:30] Noxikly: 124
+[2025-04-12 07:04:30] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:04:36] Noxikly: hihihi
+[2025-04-12 07:04:36] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:07:59] Noxikly: 111
+[2025-04-12 07:08:10] Noxikly: 111
+[2025-04-12 07:08:10] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:10:45] Noxikly: 111
+[2025-04-12 07:10:46] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:11:20] Noxikly: 111
+[2025-04-12 07:11:20] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:12:57] Noxikly: 111
+[2025-04-12 07:12:58] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:17:22] Noxikly: 123
+[2025-04-12 07:17:23] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:18:29] Noxikly: 12345
+[2025-04-12 07:18:29] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:18:40] Noxikly: УРА РАБОТАЕТ
+[2025-04-12 07:18:40] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:18:53] Noxikly: Нужно было лишь права указать
+[2025-04-12 07:18:53] Deleted User: Ваше сообщение записано в рабочий дневник.
+[2025-04-12 07:24:26] Noxikly: 112233
+[2025-04-12 07:53:52] Noxikly: /startwork sdsdsd
+[2025-04-12 08:58:02] Noxikly: /startwork Рш
+[2025-04-12 09:01:45] Noxikly: /startwork sdsd
+[2025-04-12 09:19:10] Noxikly: 12345
+[2025-04-12 09:19:53] Noxikly: 12345
+[2025-04-12 09:19:53] Deleted User: 12345
+[2025-04-12 09:20:19] Noxikly: Я иду копать картошку
+[2025-04-12 09:20:20] Deleted User: Я иду копать картошку
+[2025-04-12 09:46:29] Noxikly: Я иду копать алмазы
+[2025-04-12 09:46:31] Deleted User: Я иду копать алмазы
+[2025-04-12 09:50:06] Noxikly: Я иду копать картошку дубль 2
+[2025-04-12 09:50:06] Deleted User: Я иду копать картошку дубль 2
+[2025-04-12 09:52:53] Noxikly: Я иду копать картошку дубль 3
+[2025-04-12 09:52:54] Deleted User: Я иду копать картошку дубль 3
+[2025-04-12 09:56:20] Noxikly: Я иду копать картошку дубль 4
+[2025-04-12 09:56:20] Deleted User: Я иду копать картошку дубль 4
+[2025-04-12 09:57:07] Noxikly: Я иду копать картошку 5
+[2025-04-12 09:57:07] Deleted User: Я иду копать картошку 5
+[2025-04-12 09:59:07] Noxikly: Я иду копать картошку 6
+[2025-04-12 09:59:08] Deleted User: Я иду копать картошку 6
+[2025-04-12 10:00:42] Noxikly: Я иду копать картошку 7
+[2025-04-12 10:00:42] Deleted User: Я иду копать картошку 7
+[2025-04-12 10:01:58] Noxikly: Я иду копать картошку 8
+[2025-04-12 10:01:59] Deleted User: Я иду копать картошку 8
+[2025-04-12 10:02:38] Noxikly: 111
+[2025-04-12 10:02:39] Deleted User: 111
+[2025-04-12 10:02:44] Noxikly: 222
+[2025-04-12 10:02:44] Deleted User: 222
+[2025-04-12 10:07:00] Noxikly: 555
+[2025-04-12 10:07:00] Deleted User: 555
+[2025-04-12 10:08:45] Noxikly: 666
+[2025-04-12 10:08:46] Deleted User: 666
+[2025-04-12 10:10:31] Noxikly: 777
+[2025-04-12 10:10:31] Deleted User: 777
+[2025-04-12 10:10:47] Noxikly: 7778
+[2025-04-12 10:10:48] Deleted User: 7778
+[2025-04-12 10:10:57] Noxikly: 7777
+[2025-04-12 10:10:58] Deleted User: 7777
+[2025-04-12 10:11:00] Noxikly: 7998
+[2025-04-12 10:11:01] Deleted User: 7998
+[2025-04-12 10:22:54] Noxikly: 2323323
+[2025-04-12 10:22:54] Deleted User: 2323323
+[2025-04-12 10:22:57] Noxikly: 121212121212
+[2025-04-12 10:22:57] Deleted User: 121212121212
+[2025-04-12 10:24:47] Noxikly: 11221
+[2025-04-12 10:24:47] Deleted User: 11221
+[2025-04-12 10:24:49] Noxikly: 22112
+[2025-04-12 10:24:49] Deleted User: 22112
+[2025-04-12 10:25:46] Noxikly: 222221111
+[2025-04-12 10:25:47] Deleted User: 222221111
+[2025-04-12 10:25:51] Noxikly: 11122222
+[2025-04-12 10:25:52] Deleted User: 11122222
+[2025-04-12 10:27:55] Noxikly: 121212
+[2025-04-12 10:27:56] Deleted User: 121212
+[2025-04-12 10:27:59] Noxikly: 222111
+[2025-04-12 10:27:59] Deleted User: 222111
+[2025-04-12 10:30:25] Noxikly: 121212
+[2025-04-12 10:30:26] Deleted User: 121212
+[2025-04-12 10:54:25] Noxikly: 444323
+[2025-04-12 10:54:25] Deleted User: 444323
+[2025-04-12 10:54:46] Noxikly: 12121212212121
+[2025-04-12 10:54:47] Deleted User: 12121212212121
+[2025-04-12 10:55:09] Noxikly: 121212
+[2025-04-12 10:55:09] Deleted User: 121212
+[2025-04-12 10:55:10] Noxikly: 12121
+[2025-04-12 10:55:11] Deleted User: 12121
+[2025-04-12 10:58:09] Noxikly: 22322323
+[2025-04-12 10:58:10] Deleted User: 22322323
+[2025-04-12 10:58:11] Deleted User: Ваш статус обновлен.
+[2025-04-12 10:59:33] Noxikly: 124124124
+[2025-04-12 10:59:33] Deleted User: 124124124
+[2025-04-12 11:01:10] Noxikly: 12456
+[2025-04-12 11:01:11] Deleted User: 12456
+[2025-04-12 11:01:32] Noxikly: 12345574
+[2025-04-12 11:01:33] Deleted User: 12345574
+[2025-04-12 11:02:35] Noxikly: 123123123
+[2025-04-12 11:08:33] Noxikly: 1212121
+[2025-04-12 11:08:55] Noxikly: 12121212121
+[2025-04-12 11:08:55] Deleted User: Ваш статус:
+[2025-04-12 11:13:01] Noxikly: 1212121212
+[2025-04-12 11:13:01] Deleted User: Ваш запрос внесен в рабочий дневник.
+[2025-04-12 11:13:33] Noxikly: Все, с рабочим дневником я закончил
+[2025-04-12 11:13:33] Deleted User: Ваш запрос внесен в рабочий дневник.
+[2025-04-12 11:13:47] Noxikly: перехожу на войс
+[2025-04-12 11:13:48] Deleted User: Ваш запрос внесен в рабочий дневник.
+[2025-04-12 11:15:23] Гyд: Начинаю
+[2025-04-12 11:15:29] Гyд: А отключено окей
+[2025-04-12 11:20:08] Noxikly: ща подрублю
+[2025-04-12 11:20:16] Noxikly: подрубил
+[2025-04-12 11:26:49] Гyд: Начинаю
+[2025-04-12 11:26:50] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 11:27:02] Гyд: Закончил работу над мафией
+[2025-04-12 11:27:03] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 11:27:11] Гyд: А понял
+[2025-04-12 11:27:11] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 11:27:56] Noxikly: Но возможно есть траблы с бд, когда 1 игрок много запросов делает и бд не понимает у какого запроса статус изменять
+[2025-04-12 11:27:57] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 11:28:22] Гyд: Могу тыкнуть на любую кнопку)
+[2025-04-12 11:28:23] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 11:29:30] Noxikly: ща попробую подправить
+[2025-04-12 11:29:31] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 11:33:39] Noxikly: нука, а щас?
+[2025-04-12 11:33:39] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 11:45:59] Noxikly: /pingVoice
+[2025-04-12 11:46:00] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:08:52] Deleted User:
+    Пинг пользователей в канале <#1282677853049061380>:
+    <@1332687441026613269>
+[2025-04-12 12:09:22] Noxikly: <@902429011345559593> пинг готов
+[2025-04-12 12:09:22] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:09:36] Noxikly: команда /pingvoice
+[2025-04-12 12:09:37] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:19:11] Гyд: Оооо круто!
+[2025-04-12 12:19:11] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:24:04] Deleted User:
+    Я пишу это предложение от лица бота
+    <@1332687441026613269>
+[2025-04-12 12:25:00] Noxikly: пинги теперь готовы
+[2025-04-12 12:25:00] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:25:14] Noxikly: можно писать в различные канала и свое сообщение делат
+[2025-04-12 12:25:14] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:25:31] Deleted User:
+    ывывывыв
+    <@1332687441026613269>
+[2025-04-12 12:27:26] Deleted User:
+    ывывывывыв
+    <@1332687441026613269>
+[2025-04-12 12:29:05] Noxikly: Что же еще можно к боту прикрутить полезного?
+[2025-04-12 12:30:39] Гyд: Какой нибудь прикольный счет статистики хаза
+[2025-04-12 12:30:40] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:31:14] Noxikly: звучит геморно
+[2025-04-12 12:31:14] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:31:47] Гyд: Точно!
+[2025-04-12 12:31:51] Гyд: Запись на ивенты
+[2025-04-12 12:32:09] Гyд: Расписание ивентов, и возможность на них записаться
+[2025-04-12 12:32:40] Гyд: И аватарку боту)
+[2025-04-12 12:35:43] Deleted User:
+    я есть шыза
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 12:36:49] Deleted User:
+    Да кто такой этот ваш зе зон?
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 12:37:08] Crackenfog: [вложение: Screenshot_20250412_173703_Discord.png]
+[2025-04-12 12:37:08] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:41:30] Deleted User:
+    привет
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 12:42:05] Гyд: И пинг тех, кто записан
+[2025-04-12 12:42:06] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:42:13] Гyд: Или писание в лс
+[2025-04-12 12:42:14] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 12:44:45] Deleted User:
+    приииввееет
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 12:47:55] Deleted User:
+    12345
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 12:49:34] Deleted User:
+    123456
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 12:54:23] Deleted User:
+    1234567
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 12:56:10] Deleted User:
+    12345678
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 12:57:13] Deleted User:
+    bibaboba
+    <@663670727500759071> <@1332687441026613269>
+[2025-04-12 16:21:42] Noxikly: /mjoin
+[2025-04-12 16:21:43] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-12 16:25:00] Deleted User: Joined your channel!
+[2025-04-12 16:26:42] Deleted User: Joined your channel!
+[2025-04-12 16:27:16] Deleted User: Joined your channel!
+[2025-04-12 16:30:51] Deleted User: Joined your channel!
+[2025-04-12 16:32:59] Deleted User: Joined your channel!
+[2025-04-12 16:34:44] Deleted User: Joined your channel!
+[2025-04-12 16:35:23] Deleted User: You don't seem to be in a voice channel!
+[2025-04-12 16:35:31] Deleted User: Joined your channel!
+[2025-04-12 16:42:25] Deleted User: Зашел к вам в гости!
+[2025-04-12 16:43:31] Deleted User: Зашел к вам в гости!
+[2025-04-12 16:44:07] Deleted User: Зашел к вам в гости!
+[2025-04-12 18:07:29] Deleted User: Сейчас играет: `Rick Astley - Never Gonna Give You Up (Official Music Video)`
+[2025-04-12 18:07:31] Deleted User: Очередь воспроизведения закончена.
+[2025-04-12 18:58:09] Noxikly: . /madd
+[2025-04-12 18:58:10] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-13 05:38:15] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 05:39:53] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 05:40:26] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 05:42:41] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 05:44:45] Noxikly: clear
+[2025-04-13 05:44:49] Noxikly: а ой
+[2025-04-13 05:44:50] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-13 05:45:12] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 05:49:05] Deleted User: (пусто / системное / только медиа)
+[2025-04-13 05:49:52] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 05:54:10] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 05:59:03] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 06:12:59] Deleted User: ✅ Добавлено: **Bee Gees - Stayin' Alive (Official Music Video)**
+[2025-04-13 06:17:46] Deleted User: ✅ Добавлено: **Bee Gees - Stayin' Alive (Official Music Video)**
+[2025-04-13 06:21:24] Deleted User: 🎶 Список песен: (Добавлено: **Bee Gees - Stayin' Alive (Official Music Video)**)
+[2025-04-13 06:23:46] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+    2. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 07:03:52] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 07:22:38] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 07:27:29] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 07:27:50] Deleted User: 텅 Очередь пуста. Добавьте песни.
+[2025-04-13 07:34:29] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 07:34:50] Deleted User: ❌ Не удалось получить путь к текущей песне.
+[2025-04-13 07:36:24] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+    2. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 07:36:46] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 07:39:59] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 07:43:26] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 07:44:06] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 07:45:58] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+    2. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 07:46:32] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 07:47:28] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 07:47:46] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 07:48:56] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 07:49:16] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 07:51:20] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 07:51:41] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 07:59:36] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:00:02] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 08:02:13] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:02:36] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 08:03:29] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 08:30:27] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:30:51] Deleted User: ▶️ Воспроизведение начато...
+[2025-04-13 08:37:17] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:39:31] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:41:14] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:42:56] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:44:45] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:50:42] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:53:14] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 08:54:07] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 08:57:19] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 08:59:22] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:00:13] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:01:16] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:04:03] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:05:25] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:09:58] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:10:46] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:13:20] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 09:16:53] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:17:50] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:19:02] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:19:57] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:20:49] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:22:33] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:39:01] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:42:42] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:46:37] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:48:32] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:49:26] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+    2. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 09:51:56] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 09:54:52] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 09:56:22] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 09:58:07] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 09:58:48] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 10:04:24] Noxikly: Блять пусть идеть нахуй музыкальный бот
+[2025-04-13 10:04:39] Noxikly: Весь день с ним проебался а по итогу сижу у разбитого корыта
+[2025-04-13 10:11:03] Deleted User: Joined your channel!
+[2025-04-13 10:22:19] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 10:24:32] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 10:27:44] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 10:29:24] Deleted User: Музыкальный бот запущен. Очередь пока пуста.
+[2025-04-13 10:32:06] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 10:37:37] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 10:39:24] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 10:47:00] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 10:49:06] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 10:50:46] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 10:53:43] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 10:55:04] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 11:03:11] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 11:07:26] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 11:08:44] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 11:09:36] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 13:55:17] Deleted User: Я присоединился к вашему каналу!
+[2025-04-13 13:56:19] Deleted User: Я присоединился к вашему каналу!
+[2025-04-13 14:29:26] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 14:30:44] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 14:46:54] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 14:51:35] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 14:53:45] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 14:58:06] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 14:59:02] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 15:00:54] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 15:02:19] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 15:03:13] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 15:05:24] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 17:41:07] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 17:44:00] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 17:45:17] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 17:46:36] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 17:47:31] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 17:49:47] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+    2. ヨルシカ「晴る」×「葬送のフリーレン」SPECIAL MUSIC VIDEO／フリーレンOPテーマアニメMV [`04:43`]
+[2025-04-13 17:56:03] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 17:59:27] Deleted User:
+    Ваш плейлист: 
+    🎶 Очередь пуста.
+[2025-04-13 18:00:31] Deleted User:
+    Ваш плейлист: 
+    🎶 Очередь пуста.
+[2025-04-13 18:02:07] Deleted User:
+    Ваш плейлист: 
+    🎶 Очередь пуста.
+[2025-04-13 18:03:11] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:05:38] Deleted User:
+    Ваш плейлист: 
+    🎶 Очередь пуста.
+[2025-04-13 18:06:54] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:08:30] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:09:42] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:10:56] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:14:37] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:15:36] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:17:45] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:20:22] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:21:09] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:23:16] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-13 18:26:39] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-13 18:28:42] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-13 18:31:00] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-13 18:33:07] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-13 18:35:28] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-13 18:40:01] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-13 18:41:30] Noxikly: УРА РАБОТАЕТ
+[2025-04-13 18:41:31] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-13 18:41:44] Noxikly: ВСЕ НУ НАХУЙ ЛУЧШЕ СОХРАНЮ
+[2025-04-13 18:41:44] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-13 18:42:39] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-13 18:49:42] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+    2. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 18:54:01] Deleted User: 🎶 Очередь пуста.
+[2025-04-13 18:56:38] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+    2. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-13 18:59:23] Deleted User: 🎶 Очередь пуста.
+[2025-04-13 19:03:00] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+    2. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+[2025-04-13 19:07:37] Deleted User: 🎶 Очередь пуста.
+[2025-04-14 02:42:32] Гyд: Нифига, приятно видеть
+[2025-04-14 02:42:53] Гyд: Я знаком с Нарвентом лично
+[2025-04-14 02:43:01] Гyд: Крутой синтвейв
+[2025-04-14 08:23:18] Noxikly: харош
+[2025-04-14 08:29:17] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-14 08:31:29] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-14 08:35:15] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-14 08:39:40] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-14 08:46:25] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-14 08:49:36] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+[2025-04-14 08:57:56] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Songs that are like VØJ, Narvent - Memory Reboot [`31:57`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 09:02:32] Deleted User:
+    🎶 **Текущая очередь:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 09:08:19] Deleted User:
+    🎶 **Текущая очередь:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 09:10:29] Deleted User: 🎶 Очередь пуста.
+[2025-04-14 09:13:04] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 09:17:16] Deleted User:
+    🎶 **Текущая очередь:**
+    1. I've Been Working on the Railroad [`01:04`]
+[2025-04-14 09:18:41] Deleted User:
+    🎶 **Текущая очередь:**
+    1. I've Been Working on the Railroad [`01:04`]
+[2025-04-14 09:20:21] Deleted User:
+    🎶 **Текущая очередь:**
+    1. I've Been Working on the Railroad [`01:04`]
+[2025-04-14 09:23:59] Deleted User:
+    🎶 **Текущая очередь:**
+    1. I've Been Working on the Railroad [`01:04`]
+[2025-04-14 09:25:11] Deleted User:
+    🎶 **Текущая очередь:**
+    1. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 09:27:38] Deleted User:
+    Ваш плейлист: 
+    🎶 **Текущая очередь:**
+    1. I've Been Working on the Railroad [`01:04`]
+[2025-04-14 09:29:48] Deleted User:
+    Ваш плейлист: 
+    🎶 Очередь пуста.
+[2025-04-14 09:31:30] Deleted User:
+    Ваш плейлист: 
+    🎶 **Текущая очередь:**
+    1. I've Been Working on the Railroad [`01:04`]
+[2025-04-14 09:32:40] Deleted User:
+    Ваш плейлист: 
+    🎶 Очередь пуста.
+[2025-04-14 09:34:36] Deleted User:
+    Ваш плейлист: 
+    🎶 Очередь пуста.
+[2025-04-14 09:37:04] Deleted User: 🎶 Очередь пуста.
+[2025-04-14 09:42:03] Deleted User: 🎶 Очередь пуста.
+[2025-04-14 09:44:20] Deleted User: 🎶 Очередь пуста.
+[2025-04-14 09:46:52] Deleted User: 🎶 Очередь пуста.
+[2025-04-14 09:51:27] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 09:54:30] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 09:56:56] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 11:19:45] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 11:23:03] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 11:25:22] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 11:26:59] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 11:29:59] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 11:33:31] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 11:36:31] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 11:37:37] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 11:38:30] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 11:39:43] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 11:42:01] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 11:44:32] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:14:09] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:17:15] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:20:37] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:23:58] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:26:59] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:31:38] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:37:24] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:42:35] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:46:05] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:50:04] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:52:52] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 12:58:29] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 13:05:25] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 13:17:10] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 13:21:01] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 16:47:56] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 16:48:26] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 16:49:44] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 16:51:22] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 17:45:46] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 17:48:15] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 17:49:46] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+    2. Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 17:52:27] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 17:55:43] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ I've Been Working on the Railroad [`01:04`]
+[2025-04-14 17:56:46] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 17:59:35] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 18:01:22] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. I've Been Working on the Railroad [`01:04`]
+    2. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 18:06:22] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ Low Roar - "Anything You Need" [`03:14`]
+    2. Low Roar - "I'm Leaving" [`05:35`]
+[2025-04-14 18:17:05] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. Low Roar - "I'm Leaving" [`05:35`]
+    2. ▶️ Low Roar - "Anything You Need" [`03:14`]
+[2025-04-14 18:35:02] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 18:36:01] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+[2025-04-14 18:37:26] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-14 18:37:37] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. БИ 2 - Большие Города [`04:52`]
+    2. Rick Astley - Never Gonna Give You Up (Official Music Video) [`03:32`]
+    3. ▶️ Bee Gees - Stayin' Alive (Official Music Video) [`04:10`]
+    4. Лесник [`03:12`]
+[2025-04-14 18:37:46] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-14 19:02:02] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-14 19:02:08] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ Кукла колдуна [`03:24`]
+[2025-04-14 19:02:51] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-14 19:03:13] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ Кукла колдуна [`03:24`]
+[2025-04-14 19:04:21] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ Кукла колдуна [`03:24`]
+[2025-04-14 19:10:04] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-18 09:45:14] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-18 09:45:21] Deleted User: 🎶 Плейлист пуст.
+[2025-04-18 09:45:38] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-18 09:48:08] Deleted User: 🎶 Плейлист пуст.
+[2025-04-18 09:49:43] Гyд: /msart
+[2025-04-18 09:49:44] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-18 09:56:11] Гyд: /matop
+[2025-04-18 09:56:12] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-18 09:56:19] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-18 09:56:27] Deleted User: 🎶 Плейлист пуст.
+[2025-04-18 10:00:04] Deleted User: 🎵 Музыкальный бот остановлен, плейлист удален.
+[2025-04-18 10:00:06] Гyд: /msart
+[2025-04-18 10:00:07] Deleted User: Ваш запрос внесен в рабочий дневник
+[2025-04-18 10:00:13] Deleted User:
+    🎶 **Текущий плейлист:**
+    1. ▶️ AC/DC - Thunderstruck (Official Video) [`04:53`]
+    2. NewJeans (뉴진스) - GODS | Worlds 2023 Finals Opening Ceremony Presented by Mastercard [`03:39`]
+    3. Dire Straits - Sultans Of Swing (Official Music Video) [`04:26`]
+[2025-04-20 17:16:13] Noxikly: ./event
+[2025-04-26 18:26:08] Deleted User: Ошибка: неверный формат даты. Используйте ДД.ММ.ГГ ЧЧ:ММ
+[2025-04-26 18:27:48] Deleted User: Ошибка: неверный формат даты. Используйте ДД.ММ.ГГ ЧЧ:ММ
+[2025-04-26 18:28:23] Deleted User:
+    {
+      "message": "Event created successfully",
+      "success": true
+    }
+[2025-04-26 18:28:38] Deleted User:
+    {
+      "events": [
+        {
+          "description": "Лучшая мафия сервера",
+          "max_players": 4,
+          "name": "Мафия зоны",
+          "players": [],
+          "time": "26.04.2025 21:29"
+        }
+      ],
+      "success": true
+    }
+[2025-04-26 18:28:56] Deleted User:
+    {
+      "message": "Joined event",
+      "success": true
+    }
+[2025-04-26 18:30:51] Deleted User:
+    {
+      "message": "Event created successfully",
+      "success": true
+    }
+[2025-04-26 18:30:58] Deleted User:
+    {
+      "events": [
+        {
+          "description": "Лучшая мафия сервера",
+          "max_players": 4,
+          "name": "Мафия зоны",
+          "players": [
+            {
+              "nickname": "Noxikly",
+              "user_id": "1332687441026613269"
+            }
+          ],
+          "time": "26.04.2025 21:29"
+        },
+        {
+          "description": "выапвыпа",
+          "max_players": 3,
+          "name": "привет",
+          "players": [],
+          "time": "26.04.2025 21:32"
+        }
+      ],
+      "success": true
+    }
+[2025-04-26 18:31:10] Deleted User:
+    {
+      "message": "Event not found",
+      "success": false
+    }
+[2025-04-26 18:31:24] Deleted User:
+    {
+      "message": "Joined event",
+      "success": true
+    }
+[2025-04-26 18:31:41] Deleted User:
+    Напоминание об ивенте **привет**!
+    <@1332687441026613269>
+[2025-04-26 18:59:30] Deleted User:
+    Event successfully created!
+    Name: ghj
+    Description: ghj
+    Start of the event: 27.04.2025 22:02
+    Max players: 3
+[2025-04-26 19:00:22] Deleted User:
+    You have successfully joined the event!
+    Event name: ghj
+    Your nickname: Noxikly
+[2025-04-26 19:00:30] Deleted User:
+    List of events:
+    --------------------------
+    Name: Мафия зоны
+    Description: Лучшая мафия сервера
+    Time: 26.04.2025 21:29
+    Max players: 4
+    Players joined: 1
+    Players: Noxikly
+    --------------------------
+    Name: привет
+    Description: выапвыпа
+    Time: 26.04.2025 21:32
+    Max players: 3
+    Players joined: 1
+    Players: Noxikly
+    --------------------------
+    Name: ghj
+    Description: ghj
+    Time: 27.04.2025 22:02
+    Max players: 3
+    Players joined: 1
+    Players: Noxikly
+[2025-04-26 19:05:30] Deleted User: Event **glg** successfully created!
+[2025-04-26 19:05:41] Deleted User: You have successfully joined to:glg!
+[2025-04-27 08:51:11] Deleted User: (пусто / системное / только медиа)
+[2025-04-27 08:56:24] Deleted User: (пусто / системное / только медиа)
+[2025-04-27 08:56:53] Deleted User: (пусто / системное / только медиа)
+[2025-04-27 10:58:56] Deleted User: Successfully joined the event!
+[2025-04-27 11:04:55] Deleted User: Event not found.
+[2025-04-27 11:05:05] Deleted User: Event not found.
+[2025-04-27 11:05:14] Deleted User: Event not found.
+[2025-04-27 11:08:18] Deleted User: Successfully joined the event!
+[2025-04-27 11:12:07] Deleted User: Successfully joined the event!
+[2025-04-27 11:22:06] Deleted User: Successfully joined the event!
+[2025-04-27 11:46:19] Deleted User: Ticket category successfully set!
+[2025-04-27 11:47:27] Deleted User: Ticket created! Channel: <#1366017899017535519>
+[2025-04-27 12:03:00] Deleted User: Ticket category successfully set!
+[2025-04-27 12:03:08] Deleted User: Ticket created! Channel: <#1366021848265129985>
+[2025-04-27 13:02:07] Deleted User: Ticket category successfully set!
+[2025-04-27 13:02:13] Deleted User: Ticket created! Channel: <#1366036718154678394>
+[2025-04-27 13:39:40] Deleted User: Ticket category successfully set!
+[2025-04-27 13:39:48] Deleted User: Ticket created! Channel: <#1366046173034446964>
+[2025-04-27 18:01:22] Noxikly: о да, компиляция кода в 2 минуты. Обожаю...
+[2025-04-27 18:07:14] Deleted User:
+    ```
+    [Sun Apr 27 18:07:33 2025]
+    Action: Command Executed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /set log
+    Action: Set log channel
+    ```
+[2025-04-27 18:07:26] Deleted User: (пусто / системное / только медиа)
+[2025-04-27 18:07:27] Deleted User:
+    ```
+    [Sun Apr 27 18:07:45 2025]
+    Action: Command Executed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /journal add
+    Action: Added journal entry
+    ```
+[2025-04-27 18:09:15] Noxikly: Ура, логи...
+[2025-04-27 18:25:06] Deleted User:
+    ```
+    [Sun Apr 27 18:25:26 2025]
+    Action: Command Executed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /set log
+    Action: Set log channel
+    ```
+[2025-04-27 18:25:37] Deleted User:
+    ```
+    [Sun Apr 27 18:25:57 2025]
+    Action: Command Failed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /event create
+    Event Name: reterete
+    Time: 27.04.2025 22:00
+    Max Players: 10
+    Action: Failed to create event
+    Error: Event **reterete** successfully created by Noxikly!
+    ```
+[2025-04-27 18:26:29] Deleted User:
+    ```
+    [Sun Apr 27 18:26:49 2025]
+    Action: Command Executed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /event view
+    Action: Viewed events list
+    ```
+[2025-04-27 18:33:55] Deleted User:
+    ```
+    [Sun Apr 27 18:34:14 2025]
+    Action: Command Executed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /set log
+    Action: Set log channel
+    ```
+[2025-04-27 18:34:13] Deleted User:
+    ```
+    [Sun Apr 27 18:34:33 2025]
+    Action: Command Executed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /set journal
+    Action: Set journal channel
+    ```
+[2025-04-27 18:34:35] Deleted User:
+    ```
+    [Sun Apr 27 18:34:55 2025]
+    Action: Command Failed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /event create
+    Event Name: rere
+    Time: 27.04.2025 22:00
+    Max Players: 10
+    Action: Failed to create event
+    Error: Event **rere** successfully created by Noxikly!
+    ```
+[2025-04-27 18:34:44] Deleted User:
+    ```
+    [Sun Apr 27 18:35:03 2025]
+    Action: Command Executed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /event view
+    Action: Viewed events list
+    ```
+[2025-04-27 18:38:56] Deleted User:
+    ```
+    [Sun Apr 27 18:39:15 2025]
+    Action: Command Executed
+    Details: User: Noxikly (1332687441026613269)
+    Command: /set log
+    Action: Set log channel
+    ```
+[2025-04-30 18:24:17] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:29:40] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:33:47] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:39:25] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:40:48] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:45:06] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:47:11] Deleted User: Указанный канал не является категорией!
+[2025-04-30 18:47:37] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:48:01] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:52:25] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:53:46] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:56:53] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-04-30 18:57:14] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-04-30 19:03:01] Deleted User: Указанный канал не является категорией!
+[2025-04-30 19:03:12] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-04-30 19:03:25] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-04-30 19:09:00] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-04-30 19:09:24] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-04-30 19:09:49] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:20:37] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:20:56] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:27:03] Deleted User: Ошибка при сохранении настроек. Проверьте журнал бота для подробностей.
+[2025-05-01 08:27:10] Deleted User: Ошибка при сохранении настроек. Проверьте журнал бота для подробностей.
+[2025-05-01 08:31:35] Deleted User: Ошибка при сохранении настроек. Проверьте журнал бота для подробностей.
+[2025-05-01 08:37:36] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:37:53] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:50:30] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:50:47] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:58:08] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:58:23] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-01 08:58:33] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-05-01 09:13:34] Deleted User: Нет активных ивентов!
+[2025-05-01 09:18:47] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-05-01 09:23:15] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-05-01 09:28:15] Deleted User: Нет активных ивентов!
+[2025-05-01 09:42:11] Deleted User: Нет активных ивентов!
+[2025-05-01 09:46:27] Deleted User:
+    **Активные ивенты:**
+    
+    **aboba**
+    Описание: abobin
+    Время: 01.05.2025 12:45
+    Организатор: Noxikly
+    Участники (0/10):
+[2025-05-01 09:49:36] Deleted User:
+    **Активные ивенты:**
+    
+    **aboba**
+    Описание: abobin
+    Время: 01.05.2025 12:45
+    Организатор: Noxikly
+    Участники (0/10):
+[2025-05-01 09:52:54] Deleted User: Вы успешно присоединились к ивенту!
+[2025-05-01 09:52:57] Deleted User:
+    **Активные ивенты:**
+    
+    **aboba**
+    Описание: Нет описания
+    Время: Время не указано
+    Организатор: Неизвестный создатель
+    Участники (0/0):
+[2025-05-01 09:53:40] Deleted User:
+    **Активные ивенты:**
+    
+    **aboba**
+    Описание: Нет описания
+    Время: Время не указано
+    Организатор: Неизвестный создатель
+    Участники (0/0):
+    
+    **bo**
+    Описание: bobo
+    Время: 01.05.2025 12:55
+    Организатор: Noxikly
+    Участники (0/10):
+[2025-05-01 09:53:46] Deleted User: Вы успешно присоединились к ивенту!
+[2025-05-01 09:53:49] Deleted User:
+    **Активные ивенты:**
+    
+    **aboba**
+    Описание: Нет описания
+    Время: Время не указано
+    Организатор: Неизвестный создатель
+    Участники (0/0):
+    
+    **bo**
+    Описание: Нет описания
+    Время: Время не указано
+    Организатор: Неизвестный создатель
+    Участники (0/0):
+[2025-05-01 09:58:48] Deleted User: Вы успешно присоединились к ивенту!
+[2025-05-01 09:58:52] Deleted User:
+    **Активные ивенты:**
+    
+    **aboba**
+    Описание: abobin
+    Время: 01.05.2025 13:00
+    Организатор: Noxikly
+    Участники (1/10):
+    - Noxikly
+[2025-05-01 09:59:28] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-05-01 10:20:58] Deleted User: Вы успешно присоединились к ивенту!
+[2025-05-01 10:21:18] Deleted User: Канал уведомлений установлен на #🔬┆тестовый-полигон
+[2025-05-01 10:21:33] Deleted User:
+    Напоминание об ивенте **aboba**!
+    <@1332687441026613269>
+[2025-05-01 10:21:37] Noxikly: УРА РАБОТАЕТ
+[2025-05-01 12:46:48] Deleted User: Канал журнала не настроен! Попросите администратора настроить его с помощью команды /set journal
+[2025-05-01 12:47:01] Deleted User: Ошибка при сохранении настроек. Проверьте журнал бота для подробностей.
+[2025-05-01 12:51:30] Deleted User: Ошибка при сохранении настроек. Проверьте журнал бота для подробностей.
+[2025-05-01 13:06:17] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-05-01 13:07:00] Deleted User: Канал журнала не настроен! Попросите администратора настроить его с помощью команды /set journal
+[2025-05-01 13:07:07] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-05-01 13:07:19] Deleted User: Канал журнала не настроен! Попросите администратора настроить его с помощью команды /set journal
+[2025-05-01 13:13:15] Deleted User: Ошибка при сохранении настроек. Проверьте журнал бота для подробностей.
+[2025-05-01 13:16:56] Deleted User: Канал журнала установлен на #🔬┆тестовый-полигон
+[2025-05-03 08:44:20] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 08:48:29] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 09:02:28] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 09:06:01] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 09:09:24] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 09:12:07] Deleted User: An error occurred while adding the journal entry. Please try again later.
+[2025-05-03 09:20:25] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 09:32:43] Deleted User: An error occurred while adding the journal entry. Please try again later.
+[2025-05-03 09:35:31] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 09:39:39] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 09:49:07] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 09:49:15] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 09:57:21] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 09:57:28] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 10:01:21] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 10:01:27] Deleted User: Failed to add journal entry. Please try again later.
+[2025-05-03 10:09:51] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 10:10:10] Deleted User: An error occurred while adding the journal entry. Please try again later.
+[2025-05-03 10:10:34] Deleted User: An error occurred while adding the journal entry. Please try again later.
+[2025-05-03 10:13:34] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 10:13:44] Deleted User: An error occurred while adding the journal entry. Please try again later.
+[2025-05-03 10:17:45] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 10:17:51] Deleted User: Journal entry added successfully!
+[2025-05-03 10:23:04] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 10:23:10] Deleted User: Adding journal entry...
+[2025-05-03 10:25:35] Deleted User: Канал логов установлен на #🔬┆тестовый-полигон
+[2025-05-03 10:25:39] Deleted User: An error occurred while adding the journal entry. Please try again later.
+[2025-09-13 13:58:50] Zone: (пусто / системное / только медиа)
+[2025-09-13 13:59:27] Noxikly: 1
+[2025-09-13 13:59:32] Noxikly: 2
+[2025-09-13 14:00:31] Zone: (пусто / системное / только медиа)
+[2025-09-13 14:00:42] Zone: (пусто / системное / только медиа)
+[2025-09-13 14:00:54] Noxikly: Таакс
+[2025-09-13 14:11:10] Zone: (пусто / системное / только медиа)
+[2025-09-13 14:19:08] Zone: (пусто / системное / только медиа)
+[2025-09-13 15:18:42] Zone: (пусто / системное / только медиа)
+[2025-09-13 16:18:42] Zone: (пусто / системное / только медиа)
+[2025-09-14 04:46:32] Zone: (пусто / системное / только медиа)
+[2025-09-14 04:46:40] Zone: Выберите, что хотите изменить в своем профиле:
+[2025-09-14 04:47:08] Zone: Выберите, что хотите изменить в своем профиле:
+[2025-09-14 04:48:46] Zone: (пусто / системное / только медиа)
+[2025-09-14 04:48:53] Zone: (пусто / системное / только медиа)
+[2025-09-14 04:49:29] Zone: (пусто / системное / только медиа)
+[2025-09-14 04:49:43] Zone: (пусто / системное / только медиа)
+[2026-04-11 15:42:44] Zone: (пусто / системное / только медиа)
+[2026-04-11 15:44:47] Zone: (пусто / системное / только медиа)
+[2026-04-11 16:08:07] Zone: Ничего не найдено
+[2026-04-11 16:08:28] Zone: Ничего не найдено
+[2026-04-11 16:08:59] Zone: Ничего не найдено
+[2026-04-11 16:09:39] Zone: YouTube не доступен на Lavalink ноде (проверь youtube-source plugin)
+[2026-04-11 16:09:59] Zone: Ничего не найдено
+[2026-04-11 16:10:05] Zone: Ничего не найдено
+[2026-04-11 16:14:01] Zone: Ничего не найдено
+[2026-04-11 16:14:08] Zone: Ничего не найдено
+[2026-04-11 16:16:22] Zone: Ничего не найдено
+[2026-04-11 16:20:33] Zone: Сейчас играет `Молчат Дома - Этажи FULL ALBUM (Molchat Doma - Etazhi)`
+[2026-04-11 16:59:30] Zone: (пусто / системное / только медиа)
+[2026-04-11 17:09:08] Zone: Joined <#1340745416542650368>.
+[2026-04-11 17:12:06] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:12:28] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:19:01] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:19:07] Zone: Left <#1340745416542650368>
+[2026-04-11 17:39:53] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:40:14] Zone: (пусто / системное / только медиа)
+[2026-04-11 17:41:56] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:42:06] Zone: (пусто / системное / только медиа)
+[2026-04-11 17:45:35] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:45:40] Zone: (пусто / системное / только медиа)
+[2026-04-11 17:53:46] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:55:17] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:55:25] Zone: Nothing found for this link
+[2026-04-11 17:56:50] Zone: Joined <#1340745416542650368>
+[2026-04-11 17:56:57] Zone: Spotify links are not supported by current Lavalink setup. Use YouTube/SoundCloud links or enable a Spotify plugin in Lavalink.
+[2026-04-11 18:02:14] Zone: Joined <#1340745416542650368>
+[2026-04-11 18:02:54] Zone: Joined <#1340745416542650368>
+[2026-04-11 18:03:02] Zone: (пусто / системное / только медиа)
+[2026-04-11 18:03:57] Zone: Could not load track: Something went wrong while looking up the track.
+[2026-04-11 18:08:23] Zone: Joined <#1340745416542650368>
+[2026-04-11 18:08:33] Zone: Could not load track: Something went wrong while looking up the track.
+[2026-04-11 18:09:53] Zone: (пусто / системное / только медиа)
+[2026-04-11 18:24:38] Zone: Joined <#1340745416542650368>
+[2026-04-11 18:24:50] Zone: maximum recursion depth exceeded
+[2026-04-11 18:26:30] Zone: Joined <#1340745416542650368>
+[2026-04-11 18:26:56] Zone: maximum recursion depth exceeded
+[2026-04-11 18:27:49] Zone: maximum recursion depth exceeded
+[2026-04-11 18:30:25] Zone: Joined <#1340745416542650368>
+[2026-04-11 18:30:33] Zone: (пусто / системное / только медиа)
+[2026-04-11 18:30:51] Zone: Left <#1340745416542650368>
+[2026-04-11 18:32:20] Zone: (пусто / системное / только медиа)
+[2026-04-11 18:38:57] Zone: (пусто / системное / только медиа)
+[2026-04-11 18:57:42] Zone: (пусто / системное / только медиа)
+[2026-04-11 19:00:58] Zone: (пусто / системное / только медиа)
+[2026-04-11 19:03:35] Zone: (пусто / системное / только медиа)
+[2026-04-11 19:10:19] Zone: Left <#1340745416542650368>
+[2026-04-11 19:15:59] Zone: Left <#1340745416542650368>
+[2026-04-11 19:16:50] Zone: (пусто / системное / только медиа)
+[2026-04-12 07:59:49] Zone: (пусто / системное / только медиа)
+[2026-04-12 08:00:06] Zone: (пусто / системное / только медиа)
+[2026-04-12 11:48:41] Zone: (пусто / системное / только медиа)
