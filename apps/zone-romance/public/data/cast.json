@@ -293,6 +293,18 @@
       "traits": ["ломаный язык", "вики Зоны", "лоровые портреты", "технический неполадка"],
       "motive": "Объяснить Зону так, будто это даташит чувств",
       "voice": "Канцелярит + внезапные точные портреты («васикир — порядок в мире хаос»)"
+    },
+	  {
+      "id": "NotGoodGameIsNotGood",
+      "displayName": "Гуд?",
+      "skinUsername": "GoodGameIsGood",
+      "romanceEligible": false,
+      "depthTier": "ensemble_only",
+      "role": "mentor",
+      "accentColor": "#c28242",
+      "traits": ["ты что-то знаешь о нём?"],
+      "motive": "Кто это?",
+      "voice": "Кто это?"
     }
   ]
 }
